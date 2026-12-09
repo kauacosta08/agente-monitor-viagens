@@ -85,7 +85,7 @@ Teste em 09/12/2026: o Travelpayouts devolveu 0 ofertas para FLN → MIA/MCO/FLL
 [x] Criar o módulo de cruzeiros (cruzeiros.py): lista os roteiros de 6-7 noites de MSC, Royal Caribbean e NCL saindo de Miami, Port Canaveral ou Fort Lauderdale pelo sitemap (125 roteiros), lê preço e datas de saída e guarda no histórico em USD
 [x] Criar a função de câmbio: converte USD para BRL pela cotação do dia (AwesomeAPI)
 [x] Testar os cruzeiros com dados reais: 28 roteiros com saída na janela e 7 abaixo da meta, o mais barato MSC Grandiosa (7 noites, Port Canaveral) a partir de R$ 2.209 (10/12/2026)
-[ ] Confirmar que o GitHub Actions consegue ler o site da revendedora (execução na nuvem)
+[x] Confirmar que o GitHub Actions consegue ler o site da revendedora (execução na nuvem, 10/12/2026). Lição: a AwesomeAPI de câmbio devolve 429 para os servidores do GitHub, então o câmbio tem 3 fontes (AwesomeAPI, Frankfurter, ExchangeRate-API) e usa a última cotação salva se todas falharem.
 [x] Criar o arquivo historico.json para salvar o menor preço já encontrado por rota e evitar alertas repetidos (historico.py; o arquivo é criado na primeira execução real)
 [x] Criar o módulo de e-mail que envia o resumo das ofertas encontradas (notificacao.py)
 [x] Criar o main.py que junta tudo (python main.py; com --dry-run não grava nem envia). Verificado em 10/12/2026: 3 consultas ao SerpApi, sem alertas, pois as datas de 2027 ainda não têm tarifa.
