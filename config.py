@@ -41,6 +41,30 @@ MELHORIA_MINIMA = 0.03  # só repete o alerta se o preço cair 3% além do últi
 # 3 por execução x 2 execuções/dia = ~180 por mês.
 CONSULTAS_SERPAPI_POR_EXECUCAO = 3
 
+# --- Cruzeiros --------------------------------------------------------
+# Fonte: roteiros da revendedora The Cruise Web (HTML simples, preços em USD por pessoa,
+# ocupação dupla, taxas incluídas). O preço "a partir de" é o menor entre todas as saídas
+# do roteiro e costuma ser o da cabine mais barata (em geral, interna).
+TETO_CRUZEIRO_BRL = 3600  # por pessoa, com taxas
+NOITES_CRUZEIRO = (6, 7)
+LINHAS_CRUZEIRO = {  # trecho da URL -> nome para o e-mail
+    "msc-cruises": "MSC",
+    "royal-caribbean-international": "Royal Caribbean",
+    "norwegian-cruise-line": "Norwegian (NCL)",
+}
+PORTOS_CRUZEIRO = {  # trecho da URL -> nome para o e-mail
+    "miami-florida": "Miami",
+    "port-canaveral-florida": "Port Canaveral",
+    "fort-lauderdale-florida": "Fort Lauderdale",
+}
+JANELA_CRUZEIRO = ("2027-11-15", "2027-12-10")  # data de embarque
+TOLERANCIA_DIAS_CRUZEIRO = 3  # aceita saídas até 3 dias fora da janela (ex.: 14/11 e 12/12)
+MAX_CARTOES_CRUZEIRO = 8  # roteiros além disso vão numa lista resumida no fim do e-mail
+DIAS_IGNORAR_ROTEIRO = 7  # roteiro sem saída na janela só é consultado de novo depois disso
+SITEMAP_CRUZEIROS = "https://cruiseweb.com/cruises-sitemap.xml"
+CAMBIO_URL = "https://economia.awesomeapi.com.br/json/last/USD-BRL"
+GEMINI_MODELO = "gemini-3.5-flash-lite"  # só entra se a leitura direta do preço falhar
+
 # --- Termômetro (Travelpayouts) ---------------------------------------
 ORIGEM_TERMOMETRO = "GRU"
 MESES_TERMOMETRO = ["2027-11", "2027-12"]

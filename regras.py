@@ -8,6 +8,7 @@ from config import (
     MELHORIA_MINIMA,
     MIN_HISTORICO,
     QUEDA_PROMO,
+    TETO_CRUZEIRO_BRL,
     TETO_VOO_BRL,
 )
 
@@ -63,25 +64,47 @@ def avaliar(entrada: dict, voos: list[dict], agora: datetime | None = None) -> A
         entrada["tinha_dados"] = True
 
     if melhor_voo is not None:
-        preco = melhor_voo["preco"]
-        anteriores = entrada["precos"]
-        ultimo = entrada["ultimo_alerta"]
-
-        e_novo_recorde = ultimo is None or preco < ultimo * (1 - MELHORIA_MINIMA)
-        if e_novo_recorde:
-            if preco < TETO_VOO_BRL:
-                motivos.append(ABAIXO_DO_TETO)
-            if (
-                len(anteriores) >= MIN_HISTORICO
-                and media_anterior is not None
-                and preco <= media_anterior * (1 - QUEDA_PROMO)
-            ):
-                motivos.append(QUEDA_15)
-
-        if ABAIXO_DO_TETO in motivos or QUEDA_15 in motivos:
-            entrada["ultimo_alerta"] = preco
-
-        entrada["precos"] = (anteriores + [preco])[-60:]
-        entrada["menor"] = preco if entrada["menor"] is None else min(entrada["menor"], preco)
+        motivos += _avaliar_preco(entrada, melhor_voo["preco"], melhor_voo["preco"] < TETO_VOO_BRL)
 
     return Avaliacao(motivos, melhor_voo, voo_geral, media_anterior)
+
+
+def avaliar_cruzeiro(entrada: dict, preco_usd: float, preco_brl: float, agora: datetime | None = None):
+    """Avalia o preço "a partir de" de um roteiro de cruzeiro.
+
+    O histórico (e a queda de 15%) usa o preço em USD, para a variação do dólar não parecer
+    promoção. A meta em reais compara com o preço já convertido.
+    Devolve (motivos, média anterior em USD).
+    """
+    agora = agora or datetime.now()
+    entrada["ultima_consulta"] = agora.isoformat(timespec="seconds")
+    entrada["tinha_dados"] = True
+    media_anterior = media(entrada["precos"])
+    motivos = _avaliar_preco(entrada, preco_usd, preco_brl < TETO_CRUZEIRO_BRL)
+    return motivos, media_anterior
+
+
+def _avaliar_preco(entrada: dict, preco: float, abaixo_do_teto: bool) -> list[str]:
+    """Decide se o preço merece alerta e atualiza o histórico da entrada."""
+    motivos = []
+    anteriores = entrada["precos"]
+    ultimo = entrada["ultimo_alerta"]
+    media_anterior = media(anteriores)
+
+    e_novo_recorde = ultimo is None or preco < ultimo * (1 - MELHORIA_MINIMA)
+    if e_novo_recorde:
+        if abaixo_do_teto:
+            motivos.append(ABAIXO_DO_TETO)
+        if (
+            len(anteriores) >= MIN_HISTORICO
+            and media_anterior is not None
+            and preco <= media_anterior * (1 - QUEDA_PROMO)
+        ):
+            motivos.append(QUEDA_15)
+
+    if motivos:
+        entrada["ultimo_alerta"] = preco
+
+    entrada["precos"] = (anteriores + [preco])[-60:]
+    entrada["menor"] = preco if entrada["menor"] is None else min(entrada["menor"], preco)
+    return motivos

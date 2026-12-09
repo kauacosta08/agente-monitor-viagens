@@ -6,10 +6,10 @@ Objetivo: Criar um agente autônomo em Python que monitora preços de passagens 
 
 Linguagem: Python 3.11+
 Notificações: E-mail via SMTP do Gmail (senha de app)
-Inteligência Artificial (extração de dados): Google Gemini API (gemini-2.5-flash — Free Tier), usada só para ler textos de páginas de cruzeiro e devolver JSON. A comparação com metas e histórico é feita em Python.
+Inteligência Artificial (plano B de extração): Google Gemini API (gemini-3.5-flash-lite, plano gratuito; o gemini-2.5-flash não aceita mais contas novas). Só lê o texto da página de cruzeiro quando a leitura direta do preço falha. A comparação com metas e histórico é feita em Python.
 Busca de Voos (busca principal, saindo de FLN): SerpApi, Google Flights (plano gratuito: 250 buscas/mês), filtrando LATAM, Delta e American
 Termômetro de Voos (varredura diária): Travelpayouts / Aviasales Data API (gratuita, com token). Só guarda preços pesquisados nas últimas 48 h e quase não tem dados de FLN, então é consultado a partir de GRU. Quando aparece tarifa barata para a Flórida, o agente confirma o preço saindo de FLN no SerpApi.
-Busca de Cruzeiros: Scraping leve das páginas de MSC, Royal Caribbean e NCL (requests / Playwright)
+Busca de Cruzeiros: roteiros de MSC, Royal Caribbean e NCL na revendedora The Cruise Web (HTML simples, listados pelo sitemap; preço em USD por pessoa com taxas incluídas, o robots.txt permite a leitura). Os sites oficiais não servem: a MSC Brasil bloqueia robôs (HTTP 401) e as buscas das três dependem de JavaScript.
 Câmbio: API gratuita de cotação (a definir). Uma função converte qualquer preço em USD (ou outra moeda) para BRL pela cotação do dia, e o e-mail mostra o valor original e o convertido.
 Memória / Histórico: Arquivo local historico.json versionado no Git
 Automação na Nuvem (Agendador): GitHub Actions (Cron Job 2x ao dia), repositório público
@@ -30,11 +30,12 @@ Regra de promoção: Avisar sempre que o preço cair mais de 15% em relação à
 2. Cruzeiros
 
 Portos de saída: Miami (FL), Port Canaveral (FL) ou Fort Lauderdale (FL)
-Duração: 6 a 7 noites (ideal)
+Duração: 6 a 7 noites
 Companhias de interesse: MSC Cruzeiros, Royal Caribbean e Norwegian (NCL)
 Período desejado: embarque de 15/11/2027 até 10/12/2027, encaixando na viagem de ~18 dias
 Tipo de cabine: Externa (varanda não é obrigatória), para 4 pessoas (3 adultos + 1 adolescente de 14 anos). Verificar se o preço por pessoa muda com a ocupação da cabine.
-Teto de Preço Alvo: Abaixo de R$ 3.200,00 por pessoa, com taxas inclusas
+Teto de Preço Alvo: Abaixo de R$ 3.600,00 por pessoa, com taxas inclusas (subiu de R$ 3.200 depois da Black Friday da MSC, quando houve 6 noites no MSC Seashore por menos de R$ 3.000)
+Limite do dado: o preço lido é o "a partir de" do roteiro, o menor entre todas as saídas (2027 e 2028), em geral da cabine interna. O e-mail avisa isso e leva ao site para confirmar a data e a cabine externa. A janela de embarque aceita 3 dias de tolerância (12/11 a 13/12).
 Regra de promoção: Avisar sempre que o preço cair mais de 15% em relação à média histórica salva, ou quando a companhia lançar uma promoção, mesmo que o preço continue acima do teto.
 
 3. Como o agente trata os resultados
@@ -69,9 +70,9 @@ Teste em 09/12/2026: o Travelpayouts devolveu 0 ofertas para FLN → MIA/MCO/FLL
 
 🧠 Fase 2: Extração com Google Gemini API
 
-[ ] Gerar uma chave gratuita no Google AI Studio
-[ ] Criar uma função que envia o texto de uma página de cruzeiro ao Gemini e recebe JSON (navio, data, noites, porto, preço por pessoa, se taxas estão inclusas)
-[ ] Validar que o JSON retornado tem os campos esperados, ou devolve vazio quando não encontrar nada
+[x] Gerar uma chave gratuita no Google AI Studio
+[x] Criar uma função que envia o texto de uma página de cruzeiro ao Gemini e recebe JSON com o preço por pessoa (cruzeiros.py, plano B quando a leitura direta falha)
+[x] Validar o retorno: com o preço no texto devolveu 529,0; com o preço escondido devolveu vazio (10/12/2026)
 
 🔍 Fase 3: Coleta de Dados Reais + Memória
 
@@ -81,8 +82,10 @@ Teste em 09/12/2026: o Travelpayouts devolveu 0 ofertas para FLN → MIA/MCO/FLL
 [x] Criar o módulo de voos: busca em rodízio no SerpApi (Google Flights) para FLN → MIA/MCO/FLL/TPA, com ida entre 15/11 e 10/12/2027 (de 5 em 5 dias) e volta 18 dias depois, filtrando LATAM, Delta e American (voos.py, 10/12/2026)
 [x] Criar o módulo termômetro: varredura no Travelpayouts (prices_for_dates) saindo de GRU para MIA/MCO/FLL/TPA, que indica quando vale gastar uma consulta no SerpApi (voos.py)
 [x] Criar as regras de alerta (abaixo do teto, queda de 15%, datas abertas) com testes: regras.py e test_regras.py
-[ ] Criar o módulo de cruzeiros: ler as páginas de MSC, NCL e Royal Caribbean e extrair ofertas com o Gemini
-[ ] Criar a função de câmbio: converte para BRL qualquer preço vindo em USD (ou outra moeda) pela cotação atual
+[x] Criar o módulo de cruzeiros (cruzeiros.py): lista os roteiros de 6-7 noites de MSC, Royal Caribbean e NCL saindo de Miami, Port Canaveral ou Fort Lauderdale pelo sitemap (125 roteiros), lê preço e datas de saída e guarda no histórico em USD
+[x] Criar a função de câmbio: converte USD para BRL pela cotação do dia (AwesomeAPI)
+[x] Testar os cruzeiros com dados reais: 28 roteiros com saída na janela e 7 abaixo da meta, o mais barato MSC Grandiosa (7 noites, Port Canaveral) a partir de R$ 2.209 (10/12/2026)
+[ ] Confirmar que o GitHub Actions consegue ler o site da revendedora (execução na nuvem)
 [x] Criar o arquivo historico.json para salvar o menor preço já encontrado por rota e evitar alertas repetidos (historico.py; o arquivo é criado na primeira execução real)
 [x] Criar o módulo de e-mail que envia o resumo das ofertas encontradas (notificacao.py)
 [x] Criar o main.py que junta tudo (python main.py; com --dry-run não grava nem envia). Verificado em 10/12/2026: 3 consultas ao SerpApi, sem alertas, pois as datas de 2027 ainda não têm tarifa.
@@ -116,10 +119,12 @@ agente-monitor-viagens/
 ├── main.py                    # Código principal do agente (orquestra tudo)
 ├── config.py                  # Rotas, datas, metas e limites (ajuste aqui)
 ├── voos.py                    # Coleta de voos: SerpApi (principal) e Travelpayouts (termômetro)
+├── cruzeiros.py               # Coleta de cruzeiros (sitemap, preço, datas, câmbio, Gemini como plano B)
 ├── regras.py                  # Quando um preço merece alerta (sem rede)
 ├── historico.py               # Lê e grava o historico.json
 ├── notificacao.py             # Texto dos alertas e envio de e-mail
-├── test_regras.py             # Testes das regras (o GitHub roda a cada execução)
+├── test_regras.py             # Testes das regras de voos (o GitHub roda a cada execução)
+├── test_cruzeiros.py          # Testes offline dos cruzeiros (o GitHub roda a cada execução)
 └── scripts/
     ├── teste_email.py         # Testa só o envio de e-mail (diagnóstico da senha de app)
     └── teste_email_voos.py    # Envia e-mail de teste com preços reais (gasta 3 buscas do SerpApi)

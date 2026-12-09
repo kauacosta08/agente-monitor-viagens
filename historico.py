@@ -13,6 +13,7 @@ def carregar() -> dict:
     else:
         estado = {}
     estado.setdefault("voos", {})
+    estado.setdefault("cruzeiros", {})
     estado.setdefault("cursor", 0)
     return estado
 

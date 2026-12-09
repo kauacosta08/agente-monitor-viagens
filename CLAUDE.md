@@ -12,7 +12,9 @@ Leia o PLANO.md antes de qualquer coisa: ele tem as metas, a stack e o roadmap p
 ## Decisões já tomadas (resumo)
 - Notificação por e-mail (SMTP do Gmail, senha de app), não Telegram.
 - Voos: Travelpayouts para varredura diária e SerpApi (máx. 3 consultas por execução) para confirmar candidatos. A Amadeus Self-Service foi descontinuada.
-- Gemini só extrai dados de páginas de cruzeiro; a comparação com metas e histórico é em Python.
+- Cruzeiros: lidos da revendedora The Cruise Web (sitemap + HTML simples, preço "a partir de" em USD por pessoa, taxas incluídas), convertidos para BRL. Meta: R$ 3.600 por pessoa. Os sites oficiais não servem (MSC Brasil bloqueia robôs; buscas dependem de JavaScript).
+- Gemini (modelo gemini-3.5-flash-lite; o 2.5-flash não aceita mais contas novas) é só o plano B quando o regex do preço falha. A comparação com metas e histórico é em Python.
+- A queda de 15% dos cruzeiros compara preços em USD, para a variação do dólar não parecer promoção.
 - Preços em USD são convertidos para BRL pela cotação do dia.
 - Travelpayouts quase não tem dados de FLN (só preços pesquisados nas últimas 48 h), então serve de termômetro saindo de GRU. A busca principal de FLN é no SerpApi.
 - Google Flights ainda não vende nov/dez de 2027 (testado em 09/12/2026): o agente trata "sem tarifa" como normal e avisa quando as datas abrirem.

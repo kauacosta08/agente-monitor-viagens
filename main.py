@@ -1,23 +1,27 @@
-"""Agente Monitor de Viagens: consulta voos, compara com metas e histórico e avisa por e-mail.
+"""Agente Monitor de Viagens: consulta voos e cruzeiros, compara com metas e histórico e avisa por e-mail.
 
 Uso:
-    python main.py            # execução normal (grava o histórico e envia e-mail se houver alerta)
-    python main.py --dry-run  # só mostra o que faria: não grava histórico nem envia e-mail
+    python main.py                  # execução normal (grava o histórico e envia e-mail se houver alerta)
+    python main.py --dry-run        # só mostra o que faria: não grava histórico nem envia e-mail
+    python main.py --dry-run --sem-voos   # testa só os cruzeiros, sem gastar buscas do SerpApi
 """
 
 import argparse
 import os
 import sys
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 from dotenv import load_dotenv
 
+import cruzeiros
 import historico
 import notificacao
 import regras
 import voos
-from config import CONSULTAS_SERPAPI_POR_EXECUCAO, PASTA
+from config import CONSULTAS_SERPAPI_POR_EXECUCAO, DIAS_IGNORAR_ROTEIRO, PASTA
 
+
+# --- Voos -----------------------------------------------------------------
 
 def escolher_combinacoes(estado: dict, prioritarias: list, quantidade: int):
     """Monta a fila de consultas: primeiro as do termômetro, depois o rodízio."""
@@ -44,21 +48,8 @@ def escolher_combinacoes(estado: dict, prioritarias: list, quantidade: int):
     return fila, cursor
 
 
-def main() -> int:
-    sys.stdout.reconfigure(encoding="utf-8")
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--dry-run", action="store_true", help="não grava histórico nem envia e-mail")
-    args = parser.parse_args()
-
-    load_dotenv(PASTA / ".env")
-    chave_serpapi = os.getenv("SERPAPI_API_KEY")
-    token_travelpayouts = os.getenv("TRAVELPAYOUTS_API_KEY")
-    if not chave_serpapi:
-        print("Falta SERPAPI_API_KEY (arquivo .env ou Secrets do GitHub).")
-        return 1
-
-    estado = historico.carregar()
-
+def processar_voos(estado: dict, chave_serpapi: str, token_travelpayouts: str | None):
+    """Devolve (alertas, erros, total_de_consultas)."""
     prioritarias = voos.termometro(token_travelpayouts) if token_travelpayouts else []
     print(f"Termômetro (GRU): {len(prioritarias)} tarifa(s) barata(s) na janela de datas.")
 
@@ -96,24 +87,123 @@ def main() -> int:
             )
 
     estado["cursor"] = novo_cursor
+    alertas.sort(key=lambda a: (a["melhor"] is None, a["melhor"]["preco"] if a["melhor"] else 0))
+    return alertas, erros, len(fila)
 
-    if alertas:
-        alertas.sort(key=lambda a: (a["melhor"] is None, a["melhor"]["preco"] if a["melhor"] else 0))
-        assunto = notificacao.montar_assunto(alertas)
-        corpo = notificacao.formatar_alertas(alertas)
+
+# --- Cruzeiros --------------------------------------------------------------
+
+def _ignorado(registro: dict | None, hoje: date) -> bool:
+    return bool(
+        registro and registro.get("ignorar_ate") and date.fromisoformat(registro["ignorar_ate"]) > hoje
+    )
+
+
+def processar_cruzeiros(estado: dict, chave_gemini: str | None):
+    """Devolve a lista de alertas de cruzeiro. Lança ErroCruzeiros se nada puder ser coletado."""
+    cambio = cruzeiros.obter_cambio_usd_brl()
+    roteiros = cruzeiros.listar_roteiros()
+    registros = estado["cruzeiros"]
+    hoje = date.today()
+
+    pendentes = [url for url in roteiros if not _ignorado(registros.get(url), hoje)]
+    print(f"Cruzeiros: {len(roteiros)} roteiros de interesse ({len(roteiros) - len(pendentes)} ignorados "
+          f"por não terem saída na janela); consultando {len(pendentes)}. Dólar: R$ {cambio:.2f}")
+    resultados = cruzeiros.consultar_roteiros(pendentes, chave_gemini)
+
+    alertas, falhas, na_janela, sem_preco = [], 0, 0, 0
+    for url, res in resultados.items():
+        if "erro" in res:
+            falhas += 1
+            print(f"  ERRO: {res['erro']}")
+            continue
+
+        registro = registros.setdefault(url, regras.nova_entrada())
+        if not res["datas_janela"]:
+            registro["ignorar_ate"] = (hoje + timedelta(days=DIAS_IGNORAR_ROTEIRO)).isoformat()
+            continue
+        registro.pop("ignorar_ate", None)
+        na_janela += 1
+
+        if res["preco_usd"] is None:
+            sem_preco += 1
+            print(f"  AVISO: sem preço em {url}")
+            continue
+
+        preco_brl = res["preco_usd"] * cambio
+        motivos, media_usd = regras.avaliar_cruzeiro(registro, res["preco_usd"], preco_brl)
+        if motivos:
+            alertas.append(
+                {
+                    **roteiros[url],
+                    "url": url,
+                    "preco_usd": res["preco_usd"],
+                    "preco_brl": preco_brl,
+                    "cambio": cambio,
+                    "datas_janela": res["datas_janela"],
+                    "todas_as_saidas": res["datas"],
+                    "media_anterior": media_usd,
+                    "motivos": motivos,
+                }
+            )
+
+    if pendentes and falhas == len(pendentes):
+        raise cruzeiros.ErroCruzeiros("todas as consultas de roteiros falharam")
+    print(f"  {na_janela} roteiro(s) com saída na janela; {sem_preco} sem preço; {falhas} falha(s); "
+          f"{len(alertas)} alerta(s).")
+    alertas.sort(key=lambda a: a["preco_brl"])
+    return alertas
+
+
+# --- Execução ---------------------------------------------------------------
+
+def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dry-run", action="store_true", help="não grava histórico nem envia e-mail")
+    parser.add_argument("--sem-voos", action="store_true", help="pula os voos (não gasta buscas do SerpApi)")
+    args = parser.parse_args()
+
+    load_dotenv(PASTA / ".env")
+    chave_serpapi = os.getenv("SERPAPI_API_KEY")
+    token_travelpayouts = os.getenv("TRAVELPAYOUTS_API_KEY")
+    chave_gemini = os.getenv("GEMINI_API_KEY")
+    if not chave_serpapi and not args.sem_voos:
+        print("Falta SERPAPI_API_KEY (arquivo .env ou Secrets do GitHub).")
+        return 1
+
+    estado = historico.carregar()
+    falhas_totais = []  # componentes que falharam por completo
+
+    alertas_voo = []
+    if not args.sem_voos:
+        alertas_voo, erros_voo, total_voo = processar_voos(estado, chave_serpapi, token_travelpayouts)
+        if total_voo and len(erros_voo) == total_voo:
+            falhas_totais.append("Voos: " + "; ".join(sorted(set(erros_voo))))
+
+    alertas_cruzeiro = []
+    try:
+        alertas_cruzeiro = processar_cruzeiros(estado, chave_gemini)
+    except cruzeiros.ErroCruzeiros as erro:
+        print(f"ERRO nos cruzeiros: {erro}")
+        falhas_totais.append(f"Cruzeiros: {erro}")
+
+    if alertas_voo or alertas_cruzeiro:
+        assunto = notificacao.montar_assunto(alertas_voo, alertas_cruzeiro)
+        corpo = notificacao.formatar_alertas(alertas_voo, alertas_cruzeiro)
         print("\n" + assunto + "\n" + corpo)
         if not args.dry_run:
-            notificacao.enviar_email(assunto, corpo, notificacao.formatar_alertas_html(alertas))
+            html = notificacao.formatar_alertas_html(alertas_voo, alertas_cruzeiro)
+            notificacao.enviar_email(assunto, corpo, html)
             print("E-mail de alertas enviado.")
     else:
         print("Nenhum alerta nesta execução.")
 
-    todas_falharam = bool(fila) and len(erros) == len(fila)
-    if todas_falharam and not args.dry_run:
+    if falhas_totais and not args.dry_run:
         try:
             notificacao.enviar_email(
-                "⚠️ Monitor de Viagens: todas as consultas falharam",
-                "Nenhuma consulta funcionou nesta execução.\n\n" + "\n".join(sorted(set(erros))),
+                "⚠️ Monitor de Viagens: uma parte do agente falhou",
+                "Nesta execução, não funcionou por completo:\n\n" + "\n".join(falhas_totais),
             )
         except Exception as erro:  # não esconder o erro original
             print(f"Também não foi possível enviar o e-mail de erro: {erro}")
@@ -123,7 +213,7 @@ def main() -> int:
     else:
         historico.salvar(estado)
 
-    return 1 if todas_falharam else 0
+    return 1 if falhas_totais else 0
 
 
 if __name__ == "__main__":

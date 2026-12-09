@@ -32,7 +32,9 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Testar as regras de alerta
-        run: python test_regras.py
+        run: |
+          python test_regras.py
+          python test_cruzeiros.py
 
       - name: Executar o agente
         env:
@@ -41,6 +43,7 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           TRAVELPAYOUTS_API_KEY: ${{ secrets.TRAVELPAYOUTS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python main.py
 
       - name: Salvar o histórico

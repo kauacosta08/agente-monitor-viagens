@@ -5,7 +5,16 @@ import smtplib
 from email.message import EmailMessage
 from html import escape
 
-from config import DURACAO_DIAS, NOMES_DESTINOS, ORIGEM, PASSAGEIROS, QUEDA_PROMO, TETO_VOO_BRL
+from config import (
+    DURACAO_DIAS,
+    MAX_CARTOES_CRUZEIRO,
+    NOMES_DESTINOS,
+    ORIGEM,
+    PASSAGEIROS,
+    QUEDA_PROMO,
+    TETO_CRUZEIRO_BRL,
+    TETO_VOO_BRL,
+)
 from regras import ABAIXO_DO_TETO, DATAS_ABERTAS, QUEDA_15
 
 SMTP_HOST = "smtp.gmail.com"
@@ -18,6 +27,10 @@ VERDE, LARANJA, AZUL, CINZA = "#0a7d36", "#e8590c", "#0b5ed7", "#6b7280"
 
 def brl(valor: float) -> str:
     return f"R$ {valor:,.0f}".replace(",", ".")
+
+
+def usd(valor: float) -> str:
+    return f"US$ {valor:,.0f}"
 
 
 def data_br(iso: str) -> str:
@@ -37,18 +50,22 @@ def link_google_flights(destino: str, ida: str, volta: str) -> str:
 
 
 def percentual_queda(item: dict) -> float | None:
-    melhor, media = item.get("melhor"), item.get("media_anterior")
-    if melhor and media:
-        return 1 - melhor["preco"] / media
+    """Queda do preço atual sobre a média anterior (voo: BRL; cruzeiro: USD)."""
+    if item.get("melhor") and item.get("media_anterior"):
+        return 1 - item["melhor"]["preco"] / item["media_anterior"]
+    if item.get("preco_usd") and item.get("media_anterior"):
+        return 1 - item["preco_usd"] / item["media_anterior"]
     return None
 
 
 def selos(item: dict) -> list[tuple[str, str]]:
-    """Lista de (texto, cor) dos selos de destaque do alerta."""
+    """Lista de (texto, cor) dos selos de destaque do alerta (voo ou cruzeiro)."""
     lista = []
-    if ABAIXO_DO_TETO in item["motivos"] and item.get("melhor"):
-        economia = TETO_VOO_BRL - item["melhor"]["preco"]
-        lista.append((f"🔥 ABAIXO DA META (−{brl(economia)})", VERDE))
+    if ABAIXO_DO_TETO in item["motivos"]:
+        if item.get("melhor"):
+            lista.append((f"🔥 ABAIXO DA META (−{brl(TETO_VOO_BRL - item['melhor']['preco'])})", VERDE))
+        elif item.get("preco_brl"):
+            lista.append((f"🔥 ABAIXO DA META (−{brl(TETO_CRUZEIRO_BRL - item['preco_brl'])})", VERDE))
     if QUEDA_15 in item["motivos"]:
         queda = percentual_queda(item)
         texto = f"📉 QUEDA DE {queda:.0%} SOBRE A MÉDIA" if queda else "📉 PROMOÇÃO"
@@ -60,44 +77,70 @@ def selos(item: dict) -> list[tuple[str, str]]:
     return lista
 
 
-def montar_assunto(itens: list[dict]) -> str:
-    precos = [i["melhor"]["preco"] for i in itens if i.get("melhor")]
-    if any(ABAIXO_DO_TETO in i["motivos"] for i in itens) and precos:
-        melhor = min((i for i in itens if i.get("melhor")), key=lambda i: i["melhor"]["preco"])
-        rota = f"{ORIGEM}→{melhor['destino']}"
-        return f"🔥 OFERTA DE VOO: {rota} por {brl(melhor['melhor']['preco'])} por pessoa"
-    if any(QUEDA_15 in i["motivos"] for i in itens):
-        return f"📉 Promoção de voo: queda de preço em {len(itens)} rota(s)"
-    return f"🆕 Tarifas abertas: {len(itens)} novidade(s) de voo"
+def montar_assunto(voos: list[dict], cruzeiros: list[dict] | None = None) -> str:
+    cruzeiros = cruzeiros or []
+    voos_na_meta = [i for i in voos if ABAIXO_DO_TETO in i["motivos"] and i.get("melhor")]
+    cruzeiros_na_meta = [i for i in cruzeiros if ABAIXO_DO_TETO in i["motivos"]]
+    if voos_na_meta:
+        melhor = min(voos_na_meta, key=lambda i: i["melhor"]["preco"])
+        return f"🔥 OFERTA DE VOO: {ORIGEM}→{melhor['destino']} por {brl(melhor['melhor']['preco'])} por pessoa"
+    if cruzeiros_na_meta:
+        melhor = min(cruzeiros_na_meta, key=lambda i: i["preco_brl"])
+        return (
+            f"🔥 OFERTA DE CRUZEIRO: {melhor['linha']} {melhor['noites']} noites "
+            f"a partir de {brl(melhor['preco_brl'])} por pessoa"
+        )
+    if any(QUEDA_15 in i["motivos"] for i in voos + cruzeiros):
+        return f"📉 Promoção: queda de preço em {len(voos) + len(cruzeiros)} item(ns)"
+    return f"🆕 Tarifas abertas: {len(voos)} novidade(s) de voo"
 
 
 # --- Versão texto (fallback) ---------------------------------------------
 
-def formatar_alertas(itens: list[dict]) -> str:
+def _texto_voo(item: dict) -> list[str]:
     linhas = [
-        "AGENTE MONITOR DE VIAGENS - ALERTA DE VOOS",
-        f"Preços por pessoa, ida e volta, saindo de {ORIGEM} (viagem de ~{DURACAO_DIAS} dias).",
-        "",
+        f"{ORIGEM} -> {item['destino']} ({nome_destino(item['destino'])}) | "
+        f"ida {data_br(item['ida'])} | volta {data_br(item['volta'])}"
     ]
-    for item in itens:
+    melhor, geral = item.get("melhor"), item.get("geral")
+    if melhor:
         linhas.append(
-            f"{ORIGEM} -> {item['destino']} ({nome_destino(item['destino'])}) | "
-            f"ida {data_br(item['ida'])} | volta {data_br(item['volta'])}"
+            f"  >> {brl(melhor['preco'])} por pessoa ({', '.join(melhor['companhias'])}, "
+            f"{melhor['escalas']} escala(s))"
         )
-        melhor, geral = item.get("melhor"), item.get("geral")
-        if melhor:
-            linhas.append(
-                f"  >> {brl(melhor['preco'])} por pessoa ({', '.join(melhor['companhias'])}, "
-                f"{melhor['escalas']} escala(s))"
-            )
-        else:
-            linhas.append("  Há tarifas, mas nenhuma das companhias de interesse.")
-        if geral and (not melhor or geral["preco"] < melhor["preco"]):
-            linhas.append(f"  Mais barato de qualquer companhia: {brl(geral['preco'])} ({', '.join(geral['companhias'])})")
-        for texto, _ in selos(item):
-            linhas.append(f"  * {texto}")
-        linhas.append(f"  Ver no Google Flights: {link_google_flights(item['destino'], item['ida'], item['volta'])}")
-        linhas.append("")
+    else:
+        linhas.append("  Há tarifas, mas nenhuma das companhias de interesse.")
+    if geral and (not melhor or geral["preco"] < melhor["preco"]):
+        linhas.append(f"  Mais barato de qualquer companhia: {brl(geral['preco'])} ({', '.join(geral['companhias'])})")
+    linhas += [f"  * {texto}" for texto, _ in selos(item)]
+    linhas.append(f"  Ver no Google Flights: {link_google_flights(item['destino'], item['ida'], item['volta'])}")
+    return linhas + [""]
+
+
+def _texto_cruzeiro(item: dict) -> list[str]:
+    saidas = ", ".join(data_br(d) for d in item["datas_janela"])
+    linhas = [
+        f"{item['linha']} | {item['navio']} | {item['noites']} noites saindo de {item['porto']}",
+        f"  >> a partir de {brl(item['preco_brl'])} por pessoa, taxas incluídas "
+        f"({usd(item['preco_usd'])} x câmbio R$ {item['cambio']:.2f})",
+        f"  Saídas na sua janela: {saidas}",
+    ]
+    linhas += [f"  * {texto}" for texto, _ in selos(item)]
+    linhas.append(f"  Ver roteiro e datas: {item['url']}")
+    return linhas + [""]
+
+
+def formatar_alertas(voos: list[dict], cruzeiros: list[dict] | None = None) -> str:
+    cruzeiros = cruzeiros or []
+    linhas = ["AGENTE MONITOR DE VIAGENS - ALERTAS", ""]
+    if voos:
+        linhas += [f"VOOS (por pessoa, ida e volta, saindo de {ORIGEM}, ~{DURACAO_DIAS} dias)", ""]
+        for item in voos:
+            linhas += _texto_voo(item)
+    if cruzeiros:
+        linhas += ["CRUZEIROS (por pessoa, taxas incluídas, preço 'a partir de')", ""]
+        for item in cruzeiros:
+            linhas += _texto_cruzeiro(item)
     return "\n".join(linhas)
 
 
@@ -110,16 +153,37 @@ def _selo_html(texto: str, cor: str) -> str:
     )
 
 
-def _cartao_html(item: dict) -> str:
-    melhor, geral = item.get("melhor"), item.get("geral")
-    destino = item["destino"]
-    principal = melhor or geral
+def _moldura_cartao(item: dict, conteudo: str) -> str:
     cor_borda = VERDE if ABAIXO_DO_TETO in item["motivos"] else LARANJA if QUEDA_15 in item["motivos"] else AZUL
     if item.get("simulado"):
         cor_borda = CINZA
-
     selos_html = "".join(_selo_html(t, c) for t, c in selos(item))
+    return f"""
+    <tr><td style="padding:0 0 16px 0;">
+      <table width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;
+             border-left:8px solid {cor_borda};box-shadow:0 1px 3px rgba(0,0,0,0.12);">
+        <tr><td style="padding:20px 22px;">
+          <div style="margin-bottom:8px;">{selos_html}</div>
+          {conteudo}
+        </td></tr>
+      </table>
+    </td></tr>"""
 
+
+def _botao_html(texto: str, link: str) -> str:
+    return (
+        f'<div style="margin-top:16px;"><a href="{escape(link)}" style="display:inline-block;background:{AZUL};'
+        f'color:#ffffff;font-weight:bold;font-size:15px;text-decoration:none;padding:12px 22px;'
+        f'border-radius:8px;">{escape(texto)}</a></div>'
+    )
+
+
+def _cartao_voo_html(item: dict) -> str:
+    melhor, geral = item.get("melhor"), item.get("geral")
+    destino = item["destino"]
+    principal = melhor or geral
+
+    bloco_preco = ""
     if principal:
         cor_preco = VERDE if ABAIXO_DO_TETO in item["motivos"] else "#111827"
         companhias = escape(", ".join(principal["companhias"]))
@@ -131,8 +195,6 @@ def _cartao_html(item: dict) -> str:
             f'<div style="font-size:14px;color:#374151;margin-top:8px;">🛫 <b>{companhias}</b> · '
             f'{principal["escalas"]} escala(s)</div>'
         )
-    else:
-        bloco_preco = ""
 
     aviso = ""
     if not melhor and geral:
@@ -147,39 +209,82 @@ def _cartao_html(item: dict) -> str:
             f'{brl(geral["preco"])} ({escape(", ".join(geral["companhias"]))})</div>'
         )
 
-    link = link_google_flights(destino, item["ida"], item["volta"])
-    return f"""
-    <tr><td style="padding:0 0 16px 0;">
-      <table width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;
-             border-left:8px solid {cor_borda};box-shadow:0 1px 3px rgba(0,0,0,0.12);">
-        <tr><td style="padding:20px 22px;">
-          <div style="margin-bottom:8px;">{selos_html}</div>
+    conteudo = f"""
           <div style="font-size:20px;font-weight:bold;color:#111827;">
-            {ORIGEM} → {destino} <span style="font-weight:normal;color:{CINZA};">({escape(nome_destino(destino))})</span>
+            ✈️ {ORIGEM} → {destino} <span style="font-weight:normal;color:{CINZA};">({escape(nome_destino(destino))})</span>
           </div>
           <div style="font-size:14px;color:#374151;margin:4px 0 14px 0;">
             📅 Ida <b>{data_br(item['ida'])}</b> · Volta <b>{data_br(item['volta'])}</b> ({DURACAO_DIAS} dias)
           </div>
           {bloco_preco}
           {aviso}
-          <div style="margin-top:16px;">
-            <a href="{escape(link)}" style="display:inline-block;background:{AZUL};color:#ffffff;
-               font-weight:bold;font-size:15px;text-decoration:none;padding:12px 22px;border-radius:8px;">
-               Ver no Google Flights →</a>
+          {_botao_html("Ver no Google Flights →", link_google_flights(destino, item["ida"], item["volta"]))}"""
+    return _moldura_cartao(item, conteudo)
+
+
+def _cartao_cruzeiro_html(item: dict) -> str:
+    cor_preco = VERDE if ABAIXO_DO_TETO in item["motivos"] else "#111827"
+    saidas = " · ".join(f"<b>{data_br(d)}</b>" for d in item["datas_janela"])
+    todas = item.get("todas_as_saidas", [])
+    periodo = f"{data_br(todas[0])} a {data_br(todas[-1])}" if todas else ""
+    conteudo = f"""
+          <div style="font-size:20px;font-weight:bold;color:#111827;">
+            🚢 {escape(item['linha'])} <span style="font-weight:normal;color:{CINZA};">· {escape(item['navio'])}</span>
           </div>
-        </td></tr>
-      </table>
-    </td></tr>"""
+          <div style="font-size:14px;color:#374151;margin:4px 0 14px 0;">
+            {item['noites']} noites · saindo de <b>{escape(item['porto'])}</b><br>
+            📅 Saídas na sua janela: {saidas}
+          </div>
+          <div style="font-size:13px;color:{CINZA};">a partir de</div>
+          <div style="font-size:40px;font-weight:bold;color:{cor_preco};line-height:1.1;">{brl(item['preco_brl'])}</div>
+          <div style="font-size:13px;color:{CINZA};margin-bottom:4px;">por pessoa, taxas incluídas (ocupação dupla)</div>
+          <div style="font-size:14px;color:#374151;">{usd(item['preco_usd'])} × câmbio R$ {item['cambio']:.2f}
+            · <b>≈ {brl(item['preco_brl'] * PASSAGEIROS)}</b> para {PASSAGEIROS} pessoas (referência)</div>
+          <div style="font-size:13px;color:#92400e;background:#fef3c7;padding:8px 10px;border-radius:8px;margin-top:10px;">
+            Este é o menor preço entre todas as saídas do roteiro{f' ({periodo})' if periodo else ''},
+            em geral da cabine mais barata (interna). Confirme a data e o preço da cabine externa no site.
+          </div>
+          {_botao_html("Ver roteiro e datas →", item["url"])}"""
+    return _moldura_cartao(item, conteudo)
 
 
-def formatar_alertas_html(itens: list[dict], aviso_topo: str = "") -> str:
-    cartoes = "".join(_cartao_html(item) for item in itens)
+def _resumo_cruzeiros_extras_html(itens: list[dict]) -> str:
+    linhas = "".join(
+        f'<li style="margin:4px 0;">{escape(i["linha"])} · {escape(i["navio"])} · {i["noites"]} noites · '
+        f'{escape(i["porto"])} · <b>{brl(i["preco_brl"])}</b> · '
+        f'<a href="{escape(i["url"])}" style="color:{AZUL};">ver</a></li>'
+        for i in itens
+    )
+    return (
+        '<tr><td style="padding:0 0 16px 0;"><div style="background:#ffffff;border-radius:12px;padding:16px 22px;'
+        'font-size:14px;color:#374151;"><b>Outros roteiros de cruzeiro em destaque</b>'
+        f'<ul style="margin:8px 0 0 18px;padding:0;">{linhas}</ul></div></td></tr>'
+    )
+
+
+def _titulo_secao_html(texto: str) -> str:
+    return (
+        f'<tr><td style="padding:4px 0 10px 0;font-size:16px;font-weight:bold;color:#111827;">{escape(texto)}</td></tr>'
+    )
+
+
+def formatar_alertas_html(voos: list[dict], cruzeiros: list[dict] | None = None, aviso_topo: str = "") -> str:
+    cruzeiros = cruzeiros or []
     faixa = (
         f'<tr><td style="padding:0 0 16px 0;"><div style="background:#fef3c7;color:#92400e;font-size:13px;'
         f'padding:10px 14px;border-radius:8px;">{escape(aviso_topo)}</div></td></tr>'
         if aviso_topo
         else ""
     )
+    secoes = ""
+    if voos:
+        secoes += _titulo_secao_html("✈️ Voos") + "".join(_cartao_voo_html(i) for i in voos)
+    if cruzeiros:
+        principais, extras = cruzeiros[:MAX_CARTOES_CRUZEIRO], cruzeiros[MAX_CARTOES_CRUZEIRO:]
+        secoes += _titulo_secao_html("🚢 Cruzeiros") + "".join(_cartao_cruzeiro_html(i) for i in principais)
+        if extras:
+            secoes += _resumo_cruzeiros_extras_html(extras)
+
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"></head>
 <body style="margin:0;padding:0;background:#eef1f5;font-family:Arial,Helvetica,sans-serif;">
@@ -187,16 +292,16 @@ def formatar_alertas_html(itens: list[dict], aviso_topo: str = "") -> str:
     <tr><td align="center" style="padding:20px 10px;">
       <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;">
         <tr><td style="background:{AZUL};border-radius:12px 12px 0 0;padding:24px 22px;">
-          <div style="font-size:26px;font-weight:bold;color:#ffffff;">✈️ ALERTA DE PASSAGEM</div>
+          <div style="font-size:26px;font-weight:bold;color:#ffffff;">✈️🚢 ALERTA DE VIAGEM</div>
           <div style="font-size:14px;color:#dbeafe;margin-top:4px;">
-            Saindo de {ORIGEM} · viagem de ~{DURACAO_DIAS} dias · preços por pessoa, ida e volta · meta: {brl(TETO_VOO_BRL)}
+            Metas por pessoa: voo {brl(TETO_VOO_BRL)} (ida e volta) · cruzeiro {brl(TETO_CRUZEIRO_BRL)} (com taxas)
           </div>
         </td></tr>
         <tr><td style="height:16px;"></td></tr>
         {faixa}
-        {cartoes}
+        {secoes}
         <tr><td style="font-size:12px;color:{CINZA};text-align:center;padding:8px 0 0 0;">
-          Agente Monitor de Viagens · preços do Google Flights, sujeitos a mudança a qualquer momento.
+          Agente Monitor de Viagens · preços sujeitos a mudança a qualquer momento.
         </td></tr>
       </table>
     </td></tr>
