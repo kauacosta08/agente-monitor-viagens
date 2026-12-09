@@ -62,7 +62,6 @@ TOLERANCIA_DIAS_CRUZEIRO = 3  # aceita saídas até 3 dias fora da janela (ex.: 
 MAX_CARTOES_CRUZEIRO = 8  # roteiros além disso vão numa lista resumida no fim do e-mail
 DIAS_IGNORAR_ROTEIRO = 7  # roteiro sem saída na janela só é consultado de novo depois disso
 SITEMAP_CRUZEIROS = "https://cruiseweb.com/cruises-sitemap.xml"
-CAMBIO_URL = "https://economia.awesomeapi.com.br/json/last/USD-BRL"
 GEMINI_MODELO = "gemini-3.5-flash-lite"  # só entra se a leitura direta do preço falhar
 
 # --- Termômetro (Travelpayouts) ---------------------------------------

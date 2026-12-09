@@ -73,6 +73,41 @@ def testa_queda_de_15_usa_dolar_e_nao_o_cambio():
     assert QUEDA_15 in motivos and media == 1000
 
 
+def testa_cambio_usa_a_proxima_fonte_quando_uma_falha():
+    original = cruzeiros.FONTES_CAMBIO
+
+    def quebrada():
+        raise cruzeiros.requests.RequestException("429 Too Many Requests")
+
+    try:
+        cruzeiros.FONTES_CAMBIO = (("A", quebrada), ("B", lambda: 5.7), ("C", lambda: 9.9))
+        assert cruzeiros.obter_cambio_usd_brl() == (5.7, "B")
+    finally:
+        cruzeiros.FONTES_CAMBIO = original
+
+
+def testa_cambio_usa_a_cotacao_salva_se_tudo_falhar():
+    original = cruzeiros.FONTES_CAMBIO
+
+    def quebrada():
+        raise cruzeiros.requests.RequestException("fora do ar")
+
+    hoje = cruzeiros.date.today().isoformat()
+    antiga = (cruzeiros.date.today() - cruzeiros.timedelta(days=30)).isoformat()
+    try:
+        cruzeiros.FONTES_CAMBIO = (("A", quebrada), ("B", quebrada))
+        valor, fonte = cruzeiros.obter_cambio_usd_brl({"valor": 5.5, "data": hoje})
+        assert valor == 5.5 and fonte.startswith("última cotação salva")
+        for salvo in (None, {"valor": 5.5, "data": antiga}):  # sem cotação ou velha demais: erro
+            try:
+                cruzeiros.obter_cambio_usd_brl(salvo)
+                assert False, "devia ter falhado"
+            except cruzeiros.ErroCruzeiros:
+                pass
+    finally:
+        cruzeiros.FONTES_CAMBIO = original
+
+
 if __name__ == "__main__":
     testes = [f for nome, f in sorted(globals().items()) if nome.startswith("testa_")]
     for teste in testes:

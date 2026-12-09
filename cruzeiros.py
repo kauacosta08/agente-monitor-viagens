@@ -12,7 +12,6 @@ from datetime import date, timedelta
 import requests
 
 from config import (
-    CAMBIO_URL,
     GEMINI_MODELO,
     JANELA_CRUZEIRO,
     LINHAS_CRUZEIRO,
@@ -46,14 +45,54 @@ def _baixar(url: str) -> str:
         raise ErroCruzeiros(f"Falha ao baixar {url}: {erro}") from erro
 
 
-def obter_cambio_usd_brl() -> float:
-    """Cotação atual do dólar em reais (AwesomeAPI, gratuita)."""
-    try:
-        resposta = requests.get(CAMBIO_URL, timeout=30)
-        resposta.raise_for_status()
-        return float(resposta.json()["USDBRL"]["bid"])
-    except (requests.RequestException, KeyError, ValueError) as erro:
-        raise ErroCruzeiros(f"Falha ao obter o câmbio: {erro}") from erro
+def _json(url: str) -> dict:
+    resposta = requests.get(url, timeout=30)
+    resposta.raise_for_status()
+    return resposta.json()
+
+
+def _cambio_awesomeapi() -> float:
+    return float(_json("https://economia.awesomeapi.com.br/json/last/USD-BRL")["USDBRL"]["bid"])
+
+
+def _cambio_frankfurter() -> float:
+    return float(_json("https://api.frankfurter.dev/v1/latest?base=USD&symbols=BRL")["rates"]["BRL"])
+
+
+def _cambio_open_er() -> float:
+    return float(_json("https://open.er-api.com/v6/latest/USD")["rates"]["BRL"])
+
+
+# Várias fontes gratuitas, porque os servidores do GitHub compartilham endereço e às vezes
+# tomam "429 Too Many Requests" de uma delas.
+FONTES_CAMBIO = (
+    ("AwesomeAPI", _cambio_awesomeapi),
+    ("Frankfurter", _cambio_frankfurter),
+    ("ExchangeRate-API", _cambio_open_er),
+)
+IDADE_MAXIMA_COTACAO_SALVA = 7  # dias
+
+
+def obter_cambio_usd_brl(salvo: dict | None = None) -> tuple[float, str]:
+    """Cotação do dólar em reais. Devolve (valor, fonte).
+
+    Tenta as fontes em ordem; se todas falharem, usa a última cotação salva (até 7 dias).
+    """
+    falhas = []
+    for nome, funcao in FONTES_CAMBIO:
+        try:
+            valor = funcao()
+            if valor > 0:
+                return valor, nome
+            falhas.append(f"{nome}: valor inválido")
+        except (requests.RequestException, KeyError, ValueError, TypeError) as erro:
+            falhas.append(f"{nome}: {erro}")
+
+    if salvo and salvo.get("valor") and salvo.get("data"):
+        idade = (date.today() - date.fromisoformat(salvo["data"])).days
+        if idade <= IDADE_MAXIMA_COTACAO_SALVA:
+            return float(salvo["valor"]), f"última cotação salva ({salvo['data']})"
+    raise ErroCruzeiros("Falha ao obter o câmbio em todas as fontes: " + " | ".join(falhas))
 
 
 def interessa(url: str) -> dict | None:

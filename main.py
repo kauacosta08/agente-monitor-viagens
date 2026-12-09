@@ -101,14 +101,17 @@ def _ignorado(registro: dict | None, hoje: date) -> bool:
 
 def processar_cruzeiros(estado: dict, chave_gemini: str | None):
     """Devolve a lista de alertas de cruzeiro. Lança ErroCruzeiros se nada puder ser coletado."""
-    cambio = cruzeiros.obter_cambio_usd_brl()
+    hoje = date.today()
+    cambio, fonte_cambio = cruzeiros.obter_cambio_usd_brl(estado.get("cambio"))
+    if not fonte_cambio.startswith("última"):
+        estado["cambio"] = {"valor": cambio, "data": hoje.isoformat()}
     roteiros = cruzeiros.listar_roteiros()
     registros = estado["cruzeiros"]
-    hoje = date.today()
 
     pendentes = [url for url in roteiros if not _ignorado(registros.get(url), hoje)]
     print(f"Cruzeiros: {len(roteiros)} roteiros de interesse ({len(roteiros) - len(pendentes)} ignorados "
-          f"por não terem saída na janela); consultando {len(pendentes)}. Dólar: R$ {cambio:.2f}")
+          f"por não terem saída na janela); consultando {len(pendentes)}. "
+          f"Dólar: R$ {cambio:.2f} ({fonte_cambio})")
     resultados = cruzeiros.consultar_roteiros(pendentes, chave_gemini)
 
     alertas, falhas, na_janela, sem_preco = [], 0, 0, 0
