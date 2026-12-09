@@ -89,11 +89,12 @@ Teste em 09/12/2026: o Travelpayouts devolveu 0 ofertas para FLN → MIA/MCO/FLL
 
 ☁️ Fase 4: Automação 24/7 no GitHub Actions
 
-[ ] Criar o repositório público no GitHub e subir o projeto (sem o .env)
+[x] Criar o repositório público no GitHub e subir o projeto (sem o .env): https://github.com/kauacosta08/agente-monitor-viagens (10/12/2026)
 [x] Criar o .gitignore para bloquear o .env
-[ ] Configurar os Secrets no GitHub: EMAIL_USER, EMAIL_APP_PASSWORD, EMAIL_TO, GEMINI_API_KEY, TRAVELPAYOUTS_API_KEY, SERPAPI_API_KEY
-[ ] Criar o workflow .github/workflows/monitor.yml com cron "0 12 * * *" e "0 0 * * *" (UTC, equivale a 09:00 e 21:00 de Brasília; pode haver atraso de alguns minutos)
-[ ] Dar permissão de escrita no workflow (permissions: contents: write) para salvar o historico.json
+[x] Configurar os Secrets no GitHub: EMAIL_USER, EMAIL_APP_PASSWORD, EMAIL_TO, TRAVELPAYOUTS_API_KEY, SERPAPI_API_KEY (falta o GEMINI_API_KEY, quando começarmos os cruzeiros)
+[x] Criar o workflow .github/workflows/monitor.yml com cron "0 12 * * *" e "0 0 * * *" (UTC, equivale a 09:00 e 21:00 de Brasília; pode haver atraso de alguns minutos)
+[x] Dar permissão de escrita no workflow (permissions: contents: write) para salvar o historico.json
+[x] Testar uma execução manual na nuvem (aba Actions > Run workflow): funcionou em 16 s e o histórico foi gravado de volta (10/12/2026)
 
 🔧 Fase 5: Observação e Ajustes
 
