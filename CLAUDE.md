@@ -27,4 +27,5 @@ Leia o PLANO.md antes de qualquer coisa: ele tem as metas, a stack e o roadmap p
 - Metas, datas e limites ficam em config.py. Regras de alerta em regras.py (com test_regras.py).
 - Variáveis do .env: EMAIL_USER, EMAIL_APP_PASSWORD, EMAIL_TO, TRAVELPAYOUTS_API_KEY, SERPAPI_API_KEY, GEMINI_API_KEY.
 - Rodar: .\.venv\Scripts\python.exe main.py --dry-run (não grava nem envia e-mail).
+- scripts/ tem testes avulsos: teste_email.py (só e-mail) e teste_email_voos.py (e-mail com preços reais, gasta 3 buscas).
 - O SerpApi grátis tem 250 buscas/mês: não rode main.py sem --dry-run à toa e evite testes que consumam muitas buscas.

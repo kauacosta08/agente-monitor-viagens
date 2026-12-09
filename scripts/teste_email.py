@@ -4,15 +4,17 @@ import os
 import smtplib
 import sys
 from email.message import EmailMessage
+from pathlib import Path
 
 from dotenv import load_dotenv
 
 SMTP_HOST = "smtp.gmail.com"
 SMTP_PORT = 465  # conexão SSL
+RAIZ = Path(__file__).resolve().parent.parent  # pasta do projeto, onde fica o .env
 
 
 def main() -> int:
-    load_dotenv()
+    load_dotenv(RAIZ / ".env")
 
     usuario = os.getenv("EMAIL_USER")
     senha = os.getenv("EMAIL_APP_PASSWORD")

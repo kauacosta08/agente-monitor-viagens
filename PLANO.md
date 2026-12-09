@@ -65,7 +65,7 @@ Teste em 09/12/2026: o Travelpayouts devolveu 0 ofertas para FLN → MIA/MCO/FLL
 
 [x] Ativar a verificação em 2 etapas na conta Google e gerar uma "senha de app"
 [x] Salvar EMAIL_USER, EMAIL_APP_PASSWORD e EMAIL_TO em um arquivo .env (nunca subir senhas no GitHub!)
-[x] Criar um script teste_email.py que envia "Olá! Agente online." para o seu e-mail (enviado com sucesso em 09/12/2026)
+[x] Criar um script scripts/teste_email.py que envia "Olá! Agente online." para o seu e-mail (enviado com sucesso em 09/12/2026)
 
 🧠 Fase 2: Extração com Google Gemini API
 
@@ -119,7 +119,7 @@ agente-monitor-viagens/
 ├── regras.py                  # Quando um preço merece alerta (sem rede)
 ├── historico.py               # Lê e grava o historico.json
 ├── notificacao.py             # Texto dos alertas e envio de e-mail
-├── test_regras.py             # Testes das regras (python test_regras.py)
-├── teste_email.py             # Teste da Fase 1
-├── teste_voos.py              # Teste do Travelpayouts
-└── teste_serpapi.py           # Teste do SerpApi
+├── test_regras.py             # Testes das regras (o GitHub roda a cada execução)
+└── scripts/
+    ├── teste_email.py         # Testa só o envio de e-mail (diagnóstico da senha de app)
+    └── teste_email_voos.py    # Envia e-mail de teste com preços reais (gasta 3 buscas do SerpApi)

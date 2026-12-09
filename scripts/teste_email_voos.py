@@ -5,10 +5,13 @@ Não grava histórico. Gasta 3 buscas do SerpApi.
 
 import os
 import sys
+from pathlib import Path
 
-from dotenv import load_dotenv
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # acha os módulos da raiz
 
-import notificacao
+from dotenv import load_dotenv  # noqa: E402
+
+import notificacao  # noqa: E402
 import regras
 import voos
 from config import PASTA
