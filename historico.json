@@ -1,5 +1,5 @@
 {
-  "cursor": 3,
+  "cursor": 6,
   "voos": {
     "FLL|2027-11-15|2027-12-03": {
       "menor": null,
@@ -15,11 +15,32 @@
       "ultima_consulta": "2026-12-09T23:05:04",
       "ultimo_alerta": null
     },
+    "MCO|2027-11-20|2027-12-08": {
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": "2026-12-09T23:06:50",
+      "ultimo_alerta": null
+    },
     "MIA|2027-11-15|2027-12-03": {
       "menor": null,
       "precos": [],
       "tinha_dados": false,
       "ultima_consulta": "2026-12-09T23:05:04",
+      "ultimo_alerta": null
+    },
+    "MIA|2027-11-20|2027-12-08": {
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": "2026-12-09T23:06:50",
+      "ultimo_alerta": null
+    },
+    "TPA|2027-11-15|2027-12-03": {
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": "2026-12-09T23:06:41",
       "ultimo_alerta": null
     }
   }
