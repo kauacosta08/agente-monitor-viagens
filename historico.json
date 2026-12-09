@@ -1,6 +1,1039 @@
 {
-  "cruzeiros": {},
-  "cursor": 9,
+  "cambio": {
+    "data": "2026-12-09",
+    "valor": 5.6887
+  },
+  "cruzeiros": {
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-grandiosa/7-nights-east-caribbean-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-grandiosa/7-nights-west-caribbean-from-port-canaveral-florida": {
+      "menor": 389.0,
+      "precos": [
+        389.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": 389.0
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-meraviglia/6-nights-west-caribbean-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seashore/6-nights-east-caribbean-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seashore/6-nights-west-caribbean-from-miami-florida-1": {
+      "menor": 529.0,
+      "precos": [
+        529.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": 529.0
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seashore/7-nights-east-caribbean-from-miami-florida-2": {
+      "menor": 689.0,
+      "precos": [
+        689.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seashore/7-nights-east-caribbean-from-port-canaveral-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seashore/7-nights-west-caribbean-from-port-canaveral-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seaside/7-nights-caribbean-mini-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seaside/7-nights-east-caribbean-from-miami-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seaside/7-nights-west-caribbean-from-miami-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-america/6-nights-west-caribbean-from-miami-florida-2": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-america/7-nights-east-caribbean-from-miami-florida": {
+      "menor": 618.0,
+      "precos": [
+        618.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": 618.0
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-america/7-nights-west-caribbean-from-miami-florida": {
+      "menor": 778.0,
+      "precos": [
+        778.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-atlantic/6-nights-east-caribbean-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-atlantic/7-nights-east-caribbean-from-port-canaveral-florida-2": {
+      "menor": 841.0,
+      "precos": [
+        841.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-atlantic/7-nights-west-caribbean-from-port-canaveral-florida-2": {
+      "menor": 801.0,
+      "precos": [
+        801.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/6-night-eastern-caribbean-cruise-from-miami-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/7-night-caribbean-cruise-great-stirrup-cay-and-dominican-republic-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/7-night-caribbean-round-trip-orlando-cruise-great-stirrup-cay-and-cozumel-from-port-canaveral-florida": {
+      "menor": 719.0,
+      "precos": [
+        719.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/7-night-caribbean-round-trip-orlando-cruise-nassau-and-cozumel-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/7-night-eastern-caribbean-cruise-from-miami-florida-3": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/7-night-eastern-caribbean-cruise-from-port-canaveral-florida-2": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/7-night-western-caribbean-cruise-from-port-canaveral-florida-2": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/7-night-western-caribbean-with-great-stirrup-cay-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aura/7-night-eastern-caribbean-roundtrip-miami-cruise-great-stirrup-cay-and-dominican-republic-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aura/7-night-eastern-caribbean-with-great-stirrup-cay-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aura/7-night-western-caribbean-roundtrip-miami-cruise-harvest-caye-cozumel-and-roatan-from-miami-florida": {
+      "menor": 894.0,
+      "precos": [
+        894.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aura/7-night-western-caribbean-with-great-stirrup-cay-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-epic/6-night-caribbean-roundtrip-orlando-cruise-great-stirrup-cay-and-dominican-republic-from-port-canaveral-florida": {
+      "menor": 629.0,
+      "precos": [
+        629.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": 629.0
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-epic/7-night-caribbean-cruise-great-stirrup-cay-and-cozumel-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-epic/7-night-caribbean-round-trip-orlando-cruise-great-stirrup-cay-and-dominican-republic-from-port-canaveral-florida-2": {
+      "menor": 669.0,
+      "precos": [
+        669.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-epic/7-night-caribbean-round-trip-orlando-cruise-great-stirrup-cay-jamaica-grand-cayman-and-cozumel-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-escape/7-night-caribbean-cruise-great-stirrup-cay-and-dominican-republic-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-escape/7-night-caribbean-round-trip-orlando-cruise-great-stirrup-cay-and-dominican-republic-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-escape/7-night-eastern-caribbean-cruise-from-port-canaveral-florida-6": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-escape/7-night-western-caribbean-cruise-from-port-canaveral-florida-5": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-getaway/7-night-caribbean-cruise-great-stirrup-cay-and-dominican-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-luna/7-night-caribbean-cruise-harvest-caye-cozumel-and-roatan-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-luna/7-night-caribbean-round-trip-miami-cruise-great-stirrup-cay-and-dominican-republic-from-miami-florida": {
+      "menor": 804.0,
+      "precos": [
+        804.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-luna/7-night-caribbean-round-trip-miami-cruise-great-stirrup-cay-and-dominican-republic-from-miami-florida-1": {
+      "menor": 804.0,
+      "precos": [
+        804.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-viva/7-night-caribbean-cruise-harvest-caye-cozumel-and-roatan-from-miami-florida-3": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-adventure-of-the-seas/6-night-western-caribbean-and-perfect-day-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-adventure-of-the-seas/6-night-western-caribbean-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-adventure-of-the-seas/6-night-western-caribbean-cruise-from-fort-lauderdale-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-adventure-of-the-seas/6-night-western-caribbean-holiday-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/6-night-perfect-day-at-cococay-and-caribbean-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/6-night-perfect-day-at-cococay-and-caribbean-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/6-night-western-caribbean-and-perfect-day-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-eastern-carib-and-perfect-day-holiday-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-miami-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-eastern-caribbean-cruise-from-miami-florida-2": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-eastern-caribbean-holiday-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-perfect-day-at-cococay-and-caribbean-cruise-from-miami-florida": {
+      "menor": 806.0,
+      "precos": [
+        806.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-perfect-day-cococay-and-caribbean-holiday-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-perfect-day-cococay-and-caribbean-holiday-from-miami-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-western-caribbean-and-perfect-day-cruise-from-miami-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-brilliance-of-the-seas/7-night-caribbean-and-perfect-day-holiday-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-brilliance-of-the-seas/7-night-eastern-caribbean-holiday-cruise-from-fort-lauderdale-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/6-night-perfect-day-at-cococay-and-caribbean-cruise-from-fort-lauderdale-florida-1": {
+      "menor": 557.0,
+      "precos": [
+        557.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": 557.0
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/6-night-western-caribbean-cruise-from-fort-lauderdale-florida-3": {
+      "menor": 587.0,
+      "precos": [
+        587.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": 587.0
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-eastern-caribbean-holiday-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-perfect-day-at-cococay-and-caribbean-cruise-from-fort-lauderdale-florida": {
+      "menor": 719.0,
+      "precos": [
+        719.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-western-caribbean-holiday-cruise-from-fort-lauderdale-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-western-caribbean-holiday-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-freedom-of-the-seas/7-night-eastern-caribbean-cruise-from-miami-florida-6": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-freedom-of-the-seas/7-night-perfect-day-mexico-and-caribbean-holiday-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/6-night-western-caribbean-and-perfect-day-holiday-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-port-canaveral-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-night-eastern-caribbean-and-perfect-day-holiday-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-night-eastern-caribbean-cruise-from-port-canaveral-florida-7": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-night-perfect-day-cococay-and-eastern-caribbean-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-night-perfect-day-cococay-and-western-caribbean-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-night-western-mediterranean-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-nights-caribbean-and-perfect-day-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-nights-eastern-caribbean-and-perfect-day-cruise-from-port-canaveral-florida": {
+      "menor": 806.0,
+      "precos": [
+        806.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-nights-western-caribbean-and-perfect-day-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-nights-western-caribbean-cruise-from-port-canaveral-florida": {
+      "menor": 826.0,
+      "precos": [
+        826.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-hero-of-the-seas/7-night-perfect-day-cococay-and-caribbean-holiday-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-hero-of-the-seas/7-night-perfect-day-cococay-and-eastern-caribbean-cruise-from-miami-florida": {
+      "menor": 1291.0,
+      "precos": [
+        1291.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-hero-of-the-seas/7-night-perfect-day-cococay-and-western-caribbean-cruise-from-miami-florida": {
+      "menor": 1291.0,
+      "precos": [
+        1291.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-icon-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-icon-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-miami-florida-3": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-icon-of-the-seas/7-night-western-caribbean-and-perfect-day-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-icon-of-the-seas/7-night-western-caribbean-and-perfect-day-cruise-from-miami-florida-3": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-icon-of-the-seas/7-night-western-caribbean-cruise-from-miami-florida-5": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/6-night-western-caribbean-cruise-from-miami-florida-5": {
+      "menor": 604.0,
+      "precos": [
+        604.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": 604.0
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-miami-florida-2": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-eastern-caribbean-cruise-from-miami-florida-1": {
+      "menor": 841.0,
+      "precos": [
+        841.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-perfect-day-at-cococay-and-caribbean-cruise-from-miami-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-perfect-day-at-cococay-and-eastern-caribbean-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-perfect-day-at-cococay-and-western-caribbean-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-western-carib-and-perfect-day-holiday-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-western-caribbean-and-perfect-day-cruise-from-miami-florida-2": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-western-caribbean-cruise-from-miami-florida-1": {
+      "menor": 652.0,
+      "precos": [
+        652.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-western-caribbean-cruise-from-miami-florida-2": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-western-caribbean-holiday-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-legend-of-the-seas/6-night-perfect-day-cococay-and-western-caribbean-cruise-from-fort-lauderdale-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-legend-of-the-seas/6-night-western-caribbean-and-perfect-day-cruise-from-fort-lauderdale-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-legend-of-the-seas/6-night-western-caribbean-cruise-from-fort-lauderdale-florida-4": {
+      "menor": 1081.0,
+      "precos": [
+        1081.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-legend-of-the-seas/6-nights-western-caribbean-and-perfect-day-holiday-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-legend-of-the-seas/7-night-western-caribbean-holiday-cruise-from-fort-lauderdale-florida-2": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-oasis-of-the-seas/7-night-eastern-caribbean-and-perfect-day-holiday-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-oasis-of-the-seas/7-night-western-caribbean-and-perfect-day-holiday-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-night-eastern-caribbean-cruise-from-port-canaveral-florida-5": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-night-perfect-day-at-cococay-and-caribbean-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-night-perfect-day-at-cococay-and-western-caribbean-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-night-perfect-day-cococay-and-eastern-caribbean-cruise-from-port-canaveral-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-night-perfect-day-cococay-and-western-caribbean-cruise-from-port-canaveral-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-night-western-caribbean-and-perfect-day-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-night-western-caribbean-cruise-from-port-canaveral-florida-4": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-nights-caribbean-holiday-and-perfect-day-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-nights-eastern-caribbean-and-perfect-day-cruise-from-port-canaveral-florida-1": {
+      "menor": 1225.0,
+      "precos": [
+        1225.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-nights-western-caribbean-and-perfect-day-cruise-from-port-canaveral-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-nights-western-caribbean-cruise-from-port-canaveral-florida-1": {
+      "menor": 1324.0,
+      "precos": [
+        1324.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-nights-western-caribbean-holiday-cruise-from-port-canaveral-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-symphony-of-the-seas/6-night-eastern-caribbean-cruise-from-miami-florida-4": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-symphony-of-the-seas/6-night-perfect-day-cococay-and-east-carib-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-symphony-of-the-seas/6-night-perfect-day-cococay-and-eastern-caribbean-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-symphony-of-the-seas/6-night-perfect-day-cococay-and-west-carib-cruise-from-fort-lauderdale-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-symphony-of-the-seas/6-night-perfect-day-cococay-and-west-caribbean-cruise-from-miami-florida": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-symphony-of-the-seas/6-night-perfect-day-cococay-and-western-caribbean-cruise-from-fort-lauderdale-florida": {
+      "menor": 689.0,
+      "precos": [
+        689.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-09T23:41:50",
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-symphony-of-the-seas/6-night-western-caribbean-cruise-from-miami-florida-6": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    },
+    "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-utopia-of-the-seas/7-night-eastern-caribbean-and-perfect-day-holiday-cruise-from-port-canaveral-florida-1": {
+      "ignorar_ate": "2026-12-16",
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": null,
+      "ultimo_alerta": null
+    }
+  },
+  "cursor": 12,
   "voos": {
     "FLL|2027-11-15|2027-12-03": {
       "menor": null,
@@ -16,6 +1049,13 @@
       "ultima_consulta": "2026-12-09T23:40:02",
       "ultimo_alerta": null
     },
+    "FLL|2027-11-25|2027-12-13": {
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": "2026-12-09T23:41:34",
+      "ultimo_alerta": null
+    },
     "MCO|2027-11-15|2027-12-03": {
       "menor": null,
       "precos": [],
@@ -28,6 +1068,13 @@
       "precos": [],
       "tinha_dados": false,
       "ultima_consulta": "2026-12-09T23:06:50",
+      "ultimo_alerta": null
+    },
+    "MCO|2027-11-25|2027-12-13": {
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": "2026-12-09T23:41:25",
       "ultimo_alerta": null
     },
     "MIA|2027-11-15|2027-12-03": {
@@ -63,6 +1110,13 @@
       "precos": [],
       "tinha_dados": false,
       "ultima_consulta": "2026-12-09T23:40:02",
+      "ultimo_alerta": null
+    },
+    "TPA|2027-11-25|2027-12-13": {
+      "menor": null,
+      "precos": [],
+      "tinha_dados": false,
+      "ultima_consulta": "2026-12-09T23:41:40",
       "ultimo_alerta": null
     }
   }
