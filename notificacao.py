@@ -117,16 +117,52 @@ def _texto_voo(item: dict) -> list[str]:
     return linhas + [""]
 
 
+def _detalhes_cruzeiro(item: dict) -> dict:
+    """Textos que mudam conforme a fonte: roteiro (The Cruise Web) ou saída única (123 Cruzeiros)."""
+    fonte = item.get("fonte", "The Cruise Web")
+    if item.get("saida_unica"):
+        cabine = item.get("cabine", "interna")
+        data = data_br(item["datas_janela"][0])
+        saidas_txt = f"Saída: {data} | cabine {cabine}"
+        saidas_html = f"📅 Saída: <b>{data}</b> · cabine <b>{escape(cabine)}</b>"
+        nota = (
+            f"Preço 'a partir de' desta saída, da cabine {cabine} (a mais barata disponível). "
+            "Confirme a cabine externa no site."
+        )
+        botao = "Ver esta saída →"
+    else:
+        saidas_txt = "Saídas na sua janela: " + ", ".join(data_br(d) for d in item["datas_janela"])
+        saidas_html = "📅 Saídas na sua janela: " + " · ".join(f"<b>{data_br(d)}</b>" for d in item["datas_janela"])
+        todas = item.get("todas_as_saidas", [])
+        periodo = f" ({data_br(todas[0])} a {data_br(todas[-1])})" if todas else ""
+        nota = (
+            f"Este é o menor preço entre todas as saídas do roteiro{periodo}, em geral da cabine mais "
+            "barata (interna). Confirme a data e o preço da cabine externa no site."
+        )
+        botao = "Ver roteiro e datas →"
+    ref = item.get("referencia")
+    ref_txt = (
+        f"The Cruise Web mostra a partir de {usd(ref['preco_usd'])} para este roteiro "
+        "(menor entre todas as saídas)"
+        if ref
+        else ""
+    )
+    return {"fonte": fonte, "saidas_txt": saidas_txt, "saidas_html": saidas_html, "nota": nota,
+            "botao": botao, "ref_txt": ref_txt, "ref_url": ref["url"] if ref else ""}
+
+
 def _texto_cruzeiro(item: dict) -> list[str]:
-    saidas = ", ".join(data_br(d) for d in item["datas_janela"])
+    d = _detalhes_cruzeiro(item)
     linhas = [
-        f"{item['linha']} | {item['navio']} | {item['noites']} noites saindo de {item['porto']}",
+        f"{item['linha']} | {item['navio']} | {item['noites']} noites saindo de {item['porto']} (fonte: {d['fonte']})",
         f"  >> a partir de {brl(item['preco_brl'])} por pessoa, taxas incluídas "
         f"({usd(item['preco_usd'])} x câmbio R$ {item['cambio']:.2f})",
-        f"  Saídas na sua janela: {saidas}",
+        f"  {d['saidas_txt']}",
     ]
     linhas += [f"  * {texto}" for texto, _ in selos(item)]
-    linhas.append(f"  Ver roteiro e datas: {item['url']}")
+    if d["ref_txt"]:
+        linhas.append(f"  {d['ref_txt']}: {d['ref_url']}")
+    linhas.append(f"  Ver: {item['url']}")
     return linhas + [""]
 
 
@@ -224,16 +260,21 @@ def _cartao_voo_html(item: dict) -> str:
 
 def _cartao_cruzeiro_html(item: dict) -> str:
     cor_preco = VERDE if ABAIXO_DO_TETO in item["motivos"] else "#111827"
-    saidas = " · ".join(f"<b>{data_br(d)}</b>" for d in item["datas_janela"])
-    todas = item.get("todas_as_saidas", [])
-    periodo = f"{data_br(todas[0])} a {data_br(todas[-1])}" if todas else ""
+    d = _detalhes_cruzeiro(item)
+    referencia_html = (
+        f'<div style="font-size:13px;color:{CINZA};margin-top:8px;">🔎 {escape(d["ref_txt"])} · '
+        f'<a href="{escape(d["ref_url"])}" style="color:{AZUL};">ver</a></div>'
+        if d["ref_txt"]
+        else ""
+    )
     conteudo = f"""
           <div style="font-size:20px;font-weight:bold;color:#111827;">
             🚢 {escape(item['linha'])} <span style="font-weight:normal;color:{CINZA};">· {escape(item['navio'])}</span>
           </div>
+          <div style="font-size:12px;color:{CINZA};">Fonte: {escape(d['fonte'])}</div>
           <div style="font-size:14px;color:#374151;margin:4px 0 14px 0;">
             {item['noites']} noites · saindo de <b>{escape(item['porto'])}</b><br>
-            📅 Saídas na sua janela: {saidas}
+            {d['saidas_html']}
           </div>
           <div style="font-size:13px;color:{CINZA};">a partir de</div>
           <div style="font-size:40px;font-weight:bold;color:{cor_preco};line-height:1.1;">{brl(item['preco_brl'])}</div>
@@ -241,10 +282,10 @@ def _cartao_cruzeiro_html(item: dict) -> str:
           <div style="font-size:14px;color:#374151;">{usd(item['preco_usd'])} × câmbio R$ {item['cambio']:.2f}
             · <b>≈ {brl(item['preco_brl'] * PASSAGEIROS)}</b> para {PASSAGEIROS} pessoas (referência)</div>
           <div style="font-size:13px;color:#92400e;background:#fef3c7;padding:8px 10px;border-radius:8px;margin-top:10px;">
-            Este é o menor preço entre todas as saídas do roteiro{f' ({periodo})' if periodo else ''},
-            em geral da cabine mais barata (interna). Confirme a data e o preço da cabine externa no site.
+            {escape(d['nota'])}
           </div>
-          {_botao_html("Ver roteiro e datas →", item["url"])}"""
+          {referencia_html}
+          {_botao_html(d['botao'], item["url"])}"""
     return _moldura_cartao(item, conteudo)
 
 

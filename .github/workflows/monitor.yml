@@ -6,6 +6,11 @@ on:
     - cron: "0 12 * * *"
     - cron: "0 0 * * *"
   workflow_dispatch: # permite rodar manualmente pela aba Actions
+    inputs:
+      sem_voos:
+        description: "Rodar sem os voos (não gasta buscas do SerpApi)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write # necessário para gravar o historico.json de volta no repositório
@@ -35,6 +40,7 @@ jobs:
         run: |
           python test_regras.py
           python test_cruzeiros.py
+          python test_cruzeiros123.py
 
       - name: Executar o agente
         env:
@@ -44,7 +50,7 @@ jobs:
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           TRAVELPAYOUTS_API_KEY: ${{ secrets.TRAVELPAYOUTS_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python main.py
+        run: python main.py ${{ inputs.sem_voos && '--sem-voos' || '' }}
 
       - name: Salvar o histórico
         if: always() # grava o histórico mesmo se a execução falhar

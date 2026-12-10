@@ -62,6 +62,11 @@ TOLERANCIA_DIAS_CRUZEIRO = 3  # aceita saídas até 3 dias fora da janela (ex.: 
 MAX_CARTOES_CRUZEIRO = 8  # roteiros além disso vão numa lista resumida no fim do e-mail
 DIAS_IGNORAR_ROTEIRO = 7  # roteiro sem saída na janela só é consultado de novo depois disso
 SITEMAP_CRUZEIROS = "https://cruiseweb.com/cruises-sitemap.xml"
+# Segunda fonte: 123 Cruzeiros (uma página por saída, com data e preço da cabine interna, em USD).
+# O robots.txt proíbe a busca (/search?), mas permite as páginas /f-... e publica o sitemap.
+SITEMAP_123 = "https://www.123cruzeiros.com.br/sitemaps/br/sitemap-produtos.xml"
+LOTE_NOVAS_123 = 60  # páginas novas lidas por execução (cada uma pesa ~1 MB; lidas uma vez só)
+TENTATIVAS_123 = 3  # depois de 3 falhas seguidas a página é abandonada
 GEMINI_MODELO = "gemini-3.5-flash-lite"  # só entra se a leitura direta do preço falhar
 
 # --- Termômetro (Travelpayouts) ---------------------------------------

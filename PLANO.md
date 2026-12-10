@@ -124,7 +124,9 @@ agente-monitor-viagens/
 ├── historico.py               # Lê e grava o historico.json
 ├── notificacao.py             # Texto dos alertas e envio de e-mail
 ├── test_regras.py             # Testes das regras de voos (o GitHub roda a cada execução)
+├── cruzeiros123.py            # Segunda fonte de cruzeiros: 123 Cruzeiros (preço por saída)
 ├── test_cruzeiros.py          # Testes offline dos cruzeiros (o GitHub roda a cada execução)
+├── test_cruzeiros123.py       # Testes offline do 123 Cruzeiros (o GitHub roda a cada execução)
 └── scripts/
     ├── teste_email.py         # Testa só o envio de e-mail (diagnóstico da senha de app)
     └── teste_email_voos.py    # Envia e-mail de teste com preços reais (gasta 3 buscas do SerpApi)

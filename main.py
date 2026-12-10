@@ -14,6 +14,7 @@ from datetime import date, datetime, timedelta
 from dotenv import load_dotenv
 
 import cruzeiros
+import cruzeiros123
 import historico
 import notificacao
 import regras
@@ -114,7 +115,7 @@ def processar_cruzeiros(estado: dict, chave_gemini: str | None):
           f"Dólar: R$ {cambio:.2f} ({fonte_cambio})")
     resultados = cruzeiros.consultar_roteiros(pendentes, chave_gemini)
 
-    alertas, falhas, na_janela, sem_preco = [], 0, 0, 0
+    alertas, panorama, falhas, na_janela, sem_preco = [], [], 0, 0, 0
     for url, res in resultados.items():
         if "erro" in res:
             falhas += 1
@@ -133,6 +134,9 @@ def processar_cruzeiros(estado: dict, chave_gemini: str | None):
             print(f"  AVISO: sem preço em {url}")
             continue
 
+        panorama.append(
+            {**roteiros[url], "url": url, "datas": res["datas"], "preco_usd": res["preco_usd"]}
+        )
         preco_brl = res["preco_usd"] * cambio
         motivos, media_usd = regras.avaliar_cruzeiro(registro, res["preco_usd"], preco_brl)
         if motivos:
@@ -140,6 +144,7 @@ def processar_cruzeiros(estado: dict, chave_gemini: str | None):
                 {
                     **roteiros[url],
                     "url": url,
+                    "fonte": "The Cruise Web",
                     "preco_usd": res["preco_usd"],
                     "preco_brl": preco_brl,
                     "cambio": cambio,
@@ -154,7 +159,66 @@ def processar_cruzeiros(estado: dict, chave_gemini: str | None):
         raise cruzeiros.ErroCruzeiros("todas as consultas de roteiros falharam")
     print(f"  {na_janela} roteiro(s) com saída na janela; {sem_preco} sem preço; {falhas} falha(s); "
           f"{len(alertas)} alerta(s).")
-    alertas.sort(key=lambda a: a["preco_brl"])
+    return alertas, panorama
+
+
+def _referencia_cruiseweb(saida: dict, panorama: list[dict]) -> dict | None:
+    """Acha, no The Cruise Web, o roteiro que contém esta saída do 123 Cruzeiros (mesmo navio, noites, porto e data)."""
+    for roteiro in panorama:
+        if (
+            roteiro["noites"] == saida["noites"]
+            and roteiro["porto"] == saida["porto"]
+            and cruzeiros123.mesmo_navio(roteiro["navio"], saida["navio"])
+            and saida["data"] in roteiro["datas"]
+        ):
+            return {"preco_usd": roteiro["preco_usd"], "url": roteiro["url"]}
+    return None
+
+
+def processar_123(estado: dict, panorama: list[dict]):
+    """Segunda fonte: saídas do 123 Cruzeiros (preço por data). Lança ErroCruzeiros se tudo falhar."""
+    cache = estado.setdefault("f123", {})
+    resumo = cruzeiros123.coletar(cache)
+    lidas = resumo["lidas"]
+    print(f"123 Cruzeiros: {resumo['total']} saídas listadas; {resumo['novas_lidas']} novas lidas "
+          f"(faltam {resumo['faltam']} para o cadastro completo); {len(resumo['ofertas'])} na sua janela; "
+          f"{resumo['indisponiveis']} indisponíveis; {resumo['falhas']} falha(s).")
+    if resumo["falhas"] and resumo["falhas"] >= max(lidas, 1):
+        raise cruzeiros.ErroCruzeiros("123 Cruzeiros: todas as leituras falharam (o layout pode ter mudado)")
+    if resumo["falhas"] > 5:
+        print("  AVISO: muitas falhas de leitura no 123 Cruzeiros; vale conferir se o site mudou.")
+
+    valor_cambio = (estado.get("cambio") or {}).get("valor")
+    if not valor_cambio:
+        valor_cambio, _ = cruzeiros.obter_cambio_usd_brl(estado.get("cambio"))
+    registros = estado["cruzeiros"]
+
+    alertas = []
+    for url, saida in resumo["ofertas"]:
+        registro = registros.setdefault(url, regras.nova_entrada())
+        preco_brl = saida["preco_usd"] * valor_cambio
+        motivos, media_usd = regras.avaliar_cruzeiro(registro, saida["preco_usd"], preco_brl)
+        if motivos:
+            alertas.append(
+                {
+                    "linha": cruzeiros123.linha_da_url(url),
+                    "navio": saida["navio"],
+                    "porto": saida["porto"],
+                    "noites": saida["noites"],
+                    "url": url,
+                    "fonte": "123 Cruzeiros",
+                    "saida_unica": True,
+                    "cabine": saida["cabine"],
+                    "preco_usd": saida["preco_usd"],
+                    "preco_brl": preco_brl,
+                    "cambio": valor_cambio,
+                    "datas_janela": [saida["data"]],
+                    "media_anterior": media_usd,
+                    "motivos": motivos,
+                    "referencia": _referencia_cruiseweb(saida, panorama),
+                }
+            )
+    print(f"  {len(alertas)} alerta(s) do 123 Cruzeiros.")
     return alertas
 
 
@@ -184,12 +248,19 @@ def main() -> int:
         if total_voo and len(erros_voo) == total_voo:
             falhas_totais.append("Voos: " + "; ".join(sorted(set(erros_voo))))
 
-    alertas_cruzeiro = []
+    alertas_cruzeiro, panorama = [], []
     try:
-        alertas_cruzeiro = processar_cruzeiros(estado, chave_gemini)
+        alertas_cruzeiro, panorama = processar_cruzeiros(estado, chave_gemini)
     except cruzeiros.ErroCruzeiros as erro:
-        print(f"ERRO nos cruzeiros: {erro}")
-        falhas_totais.append(f"Cruzeiros: {erro}")
+        print(f"ERRO nos cruzeiros (The Cruise Web): {erro}")
+        falhas_totais.append(f"Cruzeiros (The Cruise Web): {erro}")
+
+    try:
+        alertas_cruzeiro += processar_123(estado, panorama)
+    except cruzeiros.ErroCruzeiros as erro:
+        print(f"ERRO nos cruzeiros (123 Cruzeiros): {erro}")
+        falhas_totais.append(f"Cruzeiros (123 Cruzeiros): {erro}")
+    alertas_cruzeiro.sort(key=lambda a: a["preco_brl"])
 
     if alertas_voo or alertas_cruzeiro:
         assunto = notificacao.montar_assunto(alertas_voo, alertas_cruzeiro)
