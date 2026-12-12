@@ -1,7 +1,7 @@
 {
   "cambio": {
-    "data": "2026-12-11",
-    "valor": 5.7119
+    "data": "2026-12-12",
+    "valor": 5.7373
   },
   "cruzeiros": {
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-grandiosa/7-nights-east-caribbean-from-port-canaveral-florida": {
@@ -23,10 +23,11 @@
         389.0,
         389.0,
         389.0,
+        409.0,
         409.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": 389.0
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-meraviglia/6-nights-west-caribbean-from-miami-florida": {
@@ -56,10 +57,11 @@
         529.0,
         529.0,
         529.0,
+        529.0,
         529.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": 529.0
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seashore/7-nights-east-caribbean-from-miami-florida-2": {
@@ -73,10 +75,11 @@
         689.0,
         689.0,
         689.0,
+        689.0,
         689.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seashore/7-nights-east-caribbean-from-port-canaveral-florida-1": {
@@ -138,10 +141,11 @@
         618.0,
         618.0,
         618.0,
+        638.0,
         638.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": 618.0
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-america/7-nights-west-caribbean-from-miami-florida": {
@@ -155,10 +159,11 @@
         778.0,
         778.0,
         778.0,
+        778.0,
         778.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-atlantic/6-nights-east-caribbean-from-port-canaveral-florida": {
@@ -180,10 +185,11 @@
         841.0,
         841.0,
         841.0,
+        841.0,
         841.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-atlantic/7-nights-west-caribbean-from-port-canaveral-florida-2": {
@@ -197,10 +203,11 @@
         801.0,
         801.0,
         801.0,
+        801.0,
         801.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/6-night-eastern-caribbean-cruise-from-miami-florida-1": {
@@ -230,10 +237,11 @@
         719.0,
         719.0,
         719.0,
+        719.0,
         719.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/7-night-caribbean-round-trip-orlando-cruise-nassau-and-cozumel-from-port-canaveral-florida": {
@@ -303,10 +311,11 @@
         894.0,
         894.0,
         894.0,
+        875.0,
         875.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aura/7-night-western-caribbean-with-great-stirrup-cay-cruise-from-miami-florida": {
@@ -328,10 +337,11 @@
         629.0,
         629.0,
         629.0,
+        629.0,
         629.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": 629.0
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-epic/7-night-caribbean-cruise-great-stirrup-cay-and-cozumel-from-port-canaveral-florida": {
@@ -353,10 +363,11 @@
         669.0,
         669.0,
         669.0,
+        669.0,
         669.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-epic/7-night-caribbean-round-trip-orlando-cruise-great-stirrup-cay-jamaica-grand-cayman-and-cozumel-from-port-canaveral-florida": {
@@ -426,10 +437,11 @@
         804.0,
         804.0,
         804.0,
+        790.0,
         790.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-luna/7-night-caribbean-round-trip-miami-cruise-great-stirrup-cay-and-dominican-republic-from-miami-florida-1": {
@@ -443,10 +455,11 @@
         804.0,
         804.0,
         804.0,
+        790.0,
         790.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-viva/7-night-caribbean-cruise-harvest-caye-cozumel-and-roatan-from-miami-florida-3": {
@@ -556,10 +569,11 @@
         806.0,
         806.0,
         806.0,
+        806.0,
         806.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-perfect-day-cococay-and-caribbean-holiday-from-miami-florida": {
@@ -613,10 +627,11 @@
         557.0,
         557.0,
         557.0,
+        557.0,
         557.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": 557.0
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/6-night-western-caribbean-cruise-from-fort-lauderdale-florida-3": {
@@ -630,10 +645,11 @@
         587.0,
         602.0,
         602.0,
+        602.0,
         602.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": 587.0
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-eastern-caribbean-holiday-cruise-from-port-canaveral-florida": {
@@ -655,10 +671,11 @@
         719.0,
         719.0,
         719.0,
+        719.0,
         719.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-western-caribbean-holiday-cruise-from-fort-lauderdale-florida-1": {
@@ -768,10 +785,11 @@
         806.0,
         825.0,
         825.0,
+        825.0,
         825.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-nights-western-caribbean-and-perfect-day-cruise-from-port-canaveral-florida": {
@@ -793,10 +811,11 @@
         826.0,
         826.0,
         826.0,
+        826.0,
         826.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-hero-of-the-seas/7-night-perfect-day-cococay-and-caribbean-holiday-cruise-from-miami-florida": {
@@ -818,10 +837,11 @@
         1291.0,
         1291.0,
         1291.0,
+        1291.0,
         1291.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-hero-of-the-seas/7-night-perfect-day-cococay-and-western-caribbean-cruise-from-miami-florida": {
@@ -835,10 +855,11 @@
         1291.0,
         1291.0,
         1291.0,
+        1291.0,
         1291.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-icon-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-miami-florida": {
@@ -892,10 +913,11 @@
         604.0,
         604.0,
         604.0,
+        604.0,
         604.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": 604.0
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-miami-florida-2": {
@@ -917,10 +939,11 @@
         841.0,
         841.0,
         841.0,
+        901.0,
         901.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-perfect-day-at-cococay-and-caribbean-cruise-from-miami-florida-1": {
@@ -974,10 +997,11 @@
         652.0,
         652.0,
         652.0,
+        652.0,
         652.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-western-caribbean-cruise-from-miami-florida-2": {
@@ -1023,10 +1047,11 @@
         1081.0,
         1081.0,
         1081.0,
+        1081.0,
         1081.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-legend-of-the-seas/6-nights-western-caribbean-and-perfect-day-holiday-cruise-from-fort-lauderdale-florida": {
@@ -1144,10 +1169,11 @@
         1225.0,
         1225.0,
         1225.0,
+        1225.0,
         1225.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-nights-western-caribbean-and-perfect-day-cruise-from-port-canaveral-florida-1": {
@@ -1169,10 +1195,11 @@
         1324.0,
         1324.0,
         1324.0,
+        1324.0,
         1324.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-nights-western-caribbean-holiday-cruise-from-port-canaveral-florida": {
@@ -1234,10 +1261,11 @@
         689.0,
         689.0,
         689.0,
+        689.0,
         689.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:28",
+      "ultima_consulta": "2026-12-12T02:43:13",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-symphony-of-the-seas/6-night-western-caribbean-cruise-from-miami-florida-6": {
@@ -1261,10 +1289,11 @@
       "precos": [
         1124.0,
         1124.0,
-        1124.0
+        1124.0,
+        1214.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:57",
+      "ultima_consulta": "2026-12-12T02:43:33",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-11653931-msc-msc-world-atlantic-caribe": {
@@ -1272,19 +1301,30 @@
       "precos": [
         811.0,
         811.0,
-        811.0
+        811.0,
+        901.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:57",
+      "ultima_consulta": "2026-12-12T02:43:33",
+      "ultimo_alerta": null
+    },
+    "https://www.123cruzeiros.com.br/f-11675443-msc-msc-grandiosa-caribe": {
+      "menor": 666.0,
+      "precos": [
+        666.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-12T02:43:33",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-11675562-msc-msc-seashore-caribe": {
       "menor": 500.0,
       "precos": [
+        500.0,
         500.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:57",
+      "ultima_consulta": "2026-12-12T02:43:33",
       "ultimo_alerta": 500.0
     },
     "https://www.123cruzeiros.com.br/f-11675597-msc-msc-seashore-caribe": {
@@ -1292,19 +1332,30 @@
       "precos": [
         632.0,
         632.0,
+        632.0,
         632.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:57",
+      "ultima_consulta": "2026-12-12T02:43:33",
       "ultimo_alerta": 632.0
+    },
+    "https://www.123cruzeiros.com.br/f-12009857-norwegian-cruise-line-norwegian-aura-caribe": {
+      "menor": 894.0,
+      "precos": [
+        894.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-12T02:43:33",
+      "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12083466-msc-msc-seashore-caribe": {
       "menor": 688.0,
       "precos": [
+        688.0,
         688.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:57",
+      "ultima_consulta": "2026-12-12T02:43:33",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12349847-royal-caribbean-explorer-of-the-seas-caribe": {
@@ -1313,10 +1364,11 @@
         480.0,
         480.0,
         534.0,
+        534.0,
         534.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:57",
+      "ultima_consulta": "2026-12-12T02:43:33",
       "ultimo_alerta": 480.0
     },
     "https://www.123cruzeiros.com.br/f-12383078-royal-caribbean-harmony-of-the-seas-caribe": {
@@ -1325,10 +1377,20 @@
         887.0,
         887.0,
         887.0,
+        887.0,
         887.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-11T14:06:57",
+      "ultima_consulta": "2026-12-12T02:43:33",
+      "ultimo_alerta": null
+    },
+    "https://www.123cruzeiros.com.br/f-12741938-norwegian-cruise-line-norwegian-aura-caribe": {
+      "menor": 899.0,
+      "precos": [
+        899.0
+      ],
+      "tinha_dados": true,
+      "ultima_consulta": "2026-12-12T02:43:33",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-7391156-royal-caribbean-star-of-the-seas-caribe": {
@@ -1395,6 +1457,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-10790526-msc-msc-opera-caribe": {
+      "cabine": "interna",
+      "data": "2028-09-22",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Opera",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Fort de France",
+      "preco_usd": 576.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-10790673-msc-msc-seashore-caribe": {
       "cabine": "interna",
       "data": "2027-09-05",
@@ -1431,6 +1505,54 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-10991575-norwegian-cruise-line-norwegian-aqua-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-30",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Aqua",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 719.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-10991589-norwegian-cruise-line-norwegian-escape-caribe": {
+      "cabine": "interna",
+      "data": "2027-10-18",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Escape",
+      "noites": 4,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 259.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-10991596-norwegian-cruise-line-norwegian-escape-caribe": {
+      "cabine": "interna",
+      "data": "2027-05-12",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Escape",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 529.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-10991827-norwegian-cruise-line-norwegian-viva-caribe": {
+      "cabine": "interna",
+      "data": "2027-05-02",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Viva",
+      "noites": 7,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 869.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-10997997-msc-msc-opera-caribe": {
       "cabine": "interna",
       "data": "2027-02-11",
@@ -1455,6 +1577,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-10998011-msc-msc-opera-caribe": {
+      "cabine": "interna",
+      "data": "2027-03-15",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Opera",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "La Romana",
+      "preco_usd": 632.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-10998018-msc-msc-opera-caribe": {
       "cabine": "interna",
       "data": "2026-12-17",
@@ -1476,6 +1610,18 @@
       "porto": null,
       "porto_original": "Fort de France",
       "preco_usd": 1250.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-10998032-msc-msc-opera-caribe": {
+      "cabine": "interna",
+      "data": "2026-12-21",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Opera",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "La Romana",
+      "preco_usd": 699.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -1584,6 +1730,30 @@
       "porto": null,
       "porto_original": "La Romana",
       "preco_usd": 599.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11065464-msc-msc-meraviglia-caribe": {
+      "cabine": "interna",
+      "data": "2027-04-04",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Meraviglia",
+      "noites": 6,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 359.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11065471-msc-msc-meraviglia-caribe": {
+      "cabine": "interna",
+      "data": "2027-03-27",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Meraviglia",
+      "noites": 8,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 596.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -1755,6 +1925,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11079324-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2027-02-07",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1099.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11079352-norwegian-cruise-line-norwegian-prima-caribe": {
       "cabine": "interna",
       "data": "2027-03-21",
@@ -1764,6 +1946,18 @@
       "porto": null,
       "porto_original": "San Juan",
       "preco_usd": 1269.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11135455-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "externa",
+      "data": "2027-03-07",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1299.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -1791,6 +1985,30 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11167654-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2027-02-14",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 899.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11167731-norwegian-cruise-line-norwegian-jewel-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-18",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Jewel",
+      "noites": 4,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 289.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11180909-msc-msc-opera-caribe": {
       "cabine": "interna",
       "data": "2027-04-12",
@@ -1800,6 +2018,18 @@
       "porto": null,
       "porto_original": "La Romana",
       "preco_usd": 189.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11180916-msc-msc-opera-caribe": {
+      "cabine": "interna",
+      "data": "2027-04-12",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Opera",
+      "noites": 4,
+      "porto": null,
+      "porto_original": "La Romana",
+      "preco_usd": 211.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -1877,6 +2107,30 @@
       "porto": "Miami",
       "porto_original": "Miami",
       "preco_usd": 458.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11264412-norwegian-cruise-line-norwegian-sun-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-02",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Sun",
+      "noites": 11,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 1209.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11264419-norwegian-cruise-line-norwegian-sun-caribe": {
+      "cabine": "interna",
+      "data": "2027-02-17",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Sun",
+      "noites": 12,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 1999.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -2162,6 +2416,30 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11414724-norwegian-cruise-line-norwegian-joy-caribe": {
+      "cabine": "interna",
+      "data": "2027-04-12",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Joy",
+      "noites": 5,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 509.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11424734-norwegian-cruise-line-norwegian-joy-caribe": {
+      "cabine": "interna",
+      "data": "2026-12-22",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Joy",
+      "noites": 4,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 629.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11460000-royal-caribbean-adventure-of-the-seas-caribe": {
       "cabine": "interna",
       "data": "2027-06-02",
@@ -2179,6 +2457,30 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11500417-norwegian-cruise-line-norwegian-dawn-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-24",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Dawn",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Jacksonville",
+      "preco_usd": 259.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11500438-norwegian-cruise-line-norwegian-dawn-caribe": {
+      "cabine": "interna",
+      "data": "2028-02-26",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Dawn",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Jacksonville",
+      "preco_usd": 489.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11500445-norwegian-cruise-line-norwegian-dawn-caribe": {
       "cabine": "interna",
       "data": "2026-12-14",
@@ -2188,6 +2490,18 @@
       "porto": null,
       "porto_original": "Jacksonville",
       "preco_usd": 309.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11502564-norwegian-cruise-line-norwegian-dawn-caribe": {
+      "cabine": "externa",
+      "data": "2027-01-07",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Dawn",
+      "noites": 4,
+      "porto": null,
+      "porto_original": "Jacksonville",
+      "preco_usd": 209.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -2721,12 +3035,12 @@
     "https://www.123cruzeiros.com.br/f-11653917-msc-msc-world-atlantic-caribe": {
       "cabine": "interna",
       "data": "2027-11-13",
-      "lida_em": "2026-12-11",
+      "lida_em": "2026-12-12",
       "navio": "MSC World Atlantic",
       "noites": 7,
       "porto": "Port Canaveral",
       "porto_original": "Porto Canaveral",
-      "preco_usd": 1124.0,
+      "preco_usd": 1214.0,
       "relevante": true,
       "tentativas": 0
     },
@@ -2745,12 +3059,12 @@
     "https://www.123cruzeiros.com.br/f-11653931-msc-msc-world-atlantic-caribe": {
       "cabine": "interna",
       "data": "2027-11-27",
-      "lida_em": "2026-12-11",
+      "lida_em": "2026-12-12",
       "navio": "MSC World Atlantic",
       "noites": 7,
       "porto": "Port Canaveral",
       "porto_original": "Porto Canaveral",
-      "preco_usd": 811.0,
+      "preco_usd": 901.0,
       "relevante": true,
       "tentativas": 0
     },
@@ -2775,6 +3089,18 @@
       "porto": "Port Canaveral",
       "porto_original": "Porto Canaveral",
       "preco_usd": 1402.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11653952-msc-msc-world-atlantic-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-26",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Atlantic",
+      "noites": 7,
+      "porto": "Port Canaveral",
+      "porto_original": "Porto Canaveral",
+      "preco_usd": 1706.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -2886,6 +3212,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11658996-msc-msc-world-atlantic-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-02",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Atlantic",
+      "noites": 13,
+      "porto": "Port Canaveral",
+      "porto_original": "Porto Canaveral",
+      "preco_usd": 1815.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11659003-msc-msc-world-atlantic-caribe": {
       "cabine": "interna",
       "data": "2028-09-16",
@@ -2982,6 +3320,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11671265-msc-msc-grandiosa-caribe": {
+      "cabine": "interna",
+      "data": "2027-11-14",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Grandiosa",
+      "noites": 4,
+      "porto": "Port Canaveral",
+      "porto_original": "Porto Canaveral",
+      "preco_usd": 359.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11671293-msc-msc-poesia-caribe": {
       "cabine": "interna",
       "data": "2028-03-16",
@@ -3039,6 +3389,18 @@
       "porto": "Miami",
       "porto_original": "Miami",
       "preco_usd": 522.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11671335-msc-msc-seashore-caribe": {
+      "cabine": "interna",
+      "data": "2028-02-26",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Seashore",
+      "noites": 8,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 731.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -3102,6 +3464,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11675443-msc-msc-grandiosa-caribe": {
+      "cabine": "interna",
+      "data": "2027-11-21",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Grandiosa",
+      "noites": 7,
+      "porto": "Port Canaveral",
+      "porto_original": "Porto Canaveral",
+      "preco_usd": 666.0,
+      "relevante": true,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11675450-msc-msc-grandiosa-caribe": {
       "cabine": "interna",
       "data": "2027-12-19",
@@ -3123,6 +3497,18 @@
       "porto": "Port Canaveral",
       "porto_original": "Porto Canaveral",
       "preco_usd": 923.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11675464-msc-msc-grandiosa-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-30",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Grandiosa",
+      "noites": 10,
+      "porto": "Port Canaveral",
+      "porto_original": "Porto Canaveral",
+      "preco_usd": 1542.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -3159,6 +3545,18 @@
       "porto": "Miami",
       "porto_original": "Miami",
       "preco_usd": 905.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11675492-msc-msc-poesia-caribe": {
+      "cabine": "interna",
+      "data": "2027-11-21",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Poesia",
+      "noites": 21,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 1976.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -3273,7 +3671,7 @@
     "https://www.123cruzeiros.com.br/f-11675562-msc-msc-seashore-caribe": {
       "cabine": "interna",
       "data": "2027-11-14",
-      "lida_em": "2026-12-11",
+      "lida_em": "2026-12-12",
       "navio": "MSC Seashore",
       "noites": 6,
       "porto": "Miami",
@@ -3297,7 +3695,7 @@
     "https://www.123cruzeiros.com.br/f-11675597-msc-msc-seashore-caribe": {
       "cabine": "interna",
       "data": "2027-12-05",
-      "lida_em": "2026-12-11",
+      "lida_em": "2026-12-12",
       "navio": "MSC Seashore",
       "noites": 7,
       "porto": "Miami",
@@ -3438,6 +3836,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11686009-msc-msc-poesia-caribe": {
+      "cabine": "interna",
+      "data": "2028-02-03",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Poesia",
+      "noites": 21,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 2043.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11686016-msc-msc-poesia-caribe": {
       "cabine": "interna",
       "data": "2028-02-13",
@@ -3474,6 +3884,30 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11686058-msc-msc-seashore-caribe": {
+      "cabine": "interna",
+      "data": "2028-02-20",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Seashore",
+      "noites": 14,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 1298.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689604-norwegian-cruise-line-norwegian-aqua-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-09",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Aqua",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 719.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11689639-norwegian-cruise-line-norwegian-escape-caribe": {
       "cabine": "interna",
       "data": "2027-12-11",
@@ -3498,6 +3932,90 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11689653-norwegian-cruise-line-norwegian-luna-caribe": {
+      "cabine": "interna",
+      "data": "2027-10-15",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Luna",
+      "noites": 2,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 399.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689667-norwegian-cruise-line-norwegian-luna-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-30",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Luna",
+      "noites": 7,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 804.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689674-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2027-11-13",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1409.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689681-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2028-02-19",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1239.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689702-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-25",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1959.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689709-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-15",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1184.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689716-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-22",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1209.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11689765-norwegian-cruise-line-norwegian-bliss-caribe": {
       "cabine": "interna",
       "data": "2028-01-15",
@@ -3507,6 +4025,42 @@
       "porto": null,
       "porto_original": "Nova Iorque",
       "preco_usd": 1179.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689779-norwegian-cruise-line-norwegian-bliss-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-10",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Bliss",
+      "noites": 12,
+      "porto": null,
+      "porto_original": "Nova Iorque",
+      "preco_usd": 1169.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689786-norwegian-cruise-line-norwegian-bliss-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-26",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Bliss",
+      "noites": 12,
+      "porto": null,
+      "porto_original": "Nova Iorque",
+      "preco_usd": 1429.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11689793-norwegian-cruise-line-norwegian-bliss-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-03",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Bliss",
+      "noites": 12,
+      "porto": null,
+      "porto_original": "Nova Iorque",
+      "preco_usd": 1319.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -3563,6 +4117,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-11690003-norwegian-cruise-line-norwegian-pearl-caribe": {
+      "cabine": "interna",
+      "data": "2028-02-18",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Pearl",
+      "noites": 8,
+      "porto": null,
+      "porto_original": "Philadelphie",
+      "preco_usd": 939.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-11690017-norwegian-cruise-line-norwegian-joy-caribe": {
       "cabine": "interna",
       "data": "2027-09-30",
@@ -3572,6 +4138,42 @@
       "porto": null,
       "porto_original": "Los Angeles",
       "preco_usd": 2339.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11690066-norwegian-cruise-line-norwegian-breakaway-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-03",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Breakaway",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 499.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11706844-norwegian-cruise-line-norwegian-luna-caribe": {
+      "cabine": "interna",
+      "data": "2028-04-02",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Luna",
+      "noites": 3,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 469.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-11706865-norwegian-cruise-line-norwegian-jewel-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-30",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Jewel",
+      "noites": 4,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 619.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -3732,6 +4334,18 @@
       "porto_original": "San Juan",
       "preco_usd": 1110.0,
       "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12009857-norwegian-cruise-line-norwegian-aura-caribe": {
+      "cabine": "interna",
+      "data": "2027-11-27",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Aura",
+      "noites": 7,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 894.0,
+      "relevante": true,
       "tentativas": 0
     },
     "https://www.123cruzeiros.com.br/f-12018859-royal-caribbean-jewel-of-the-seas-caribe": {
@@ -4121,7 +4735,7 @@
     "https://www.123cruzeiros.com.br/f-12083466-msc-msc-seashore-caribe": {
       "cabine": "interna",
       "data": "2027-11-28",
-      "lida_em": "2026-12-11",
+      "lida_em": "2026-12-12",
       "navio": "MSC Seashore",
       "noites": 7,
       "porto": "Miami",
@@ -4190,6 +4804,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12083508-msc-msc-seashore-caribe": {
+      "cabine": "interna",
+      "data": "2028-03-05",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Seashore",
+      "noites": 6,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 601.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12083515-msc-msc-seashore-caribe": {
       "cabine": "interna",
       "data": "2028-03-11",
@@ -4238,8 +4864,32 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12093072-norwegian-cruise-line-norwegian-pearl-caribe": {
+      "cabine": "interna",
+      "data": "2027-03-12",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Pearl",
+      "noites": 8,
+      "porto": null,
+      "porto_original": "Philadelphie",
+      "preco_usd": 769.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12093121-norwegian-cruise-line-norwegian-sun-caribe": {
       "indisponivel": true,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12093128-norwegian-cruise-line-norwegian-jewel-caribe": {
+      "cabine": "interna",
+      "data": "2026-12-23",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Jewel",
+      "noites": 12,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 1569.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -4289,8 +4939,80 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12169618-norwegian-cruise-line-norwegian-gem-caribe": {
+      "cabine": "interna",
+      "data": "2027-11-09",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Gem",
+      "noites": 10,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 1439.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12169625-norwegian-cruise-line-norwegian-gem-caribe": {
       "indisponivel": true,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12173094-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2027-02-28",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 849.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12173115-norwegian-cruise-line-norwegian-getaway-caribe": {
+      "cabine": "interna",
+      "data": "2027-02-12",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Getaway",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 279.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12173122-norwegian-cruise-line-norwegian-escape-caribe": {
+      "cabine": "interna",
+      "data": "2027-04-19",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Escape",
+      "noites": 4,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 289.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12173129-norwegian-cruise-line-norwegian-dawn-caribe": {
+      "cabine": "externa",
+      "data": "2026-12-19",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Dawn",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Jacksonville",
+      "preco_usd": 539.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12173136-norwegian-cruise-line-norwegian-dawn-caribe": {
+      "cabine": "interna",
+      "data": "2027-03-21",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Dawn",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Jacksonville",
+      "preco_usd": 399.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -4313,6 +5035,18 @@
     },
     "https://www.123cruzeiros.com.br/f-12174646-norwegian-cruise-line-norwegian-sun-caribe": {
       "indisponivel": true,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12174667-norwegian-cruise-line-norwegian-joy-caribe": {
+      "cabine": "interna",
+      "data": "2027-03-01",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Joy",
+      "noites": 4,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 279.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -4403,6 +5137,30 @@
     "https://www.123cruzeiros.com.br/f-12251486-msc-msc-world-europa-caribe": {
       "tentativas": 1
     },
+    "https://www.123cruzeiros.com.br/f-12251507-msc-msc-world-europa-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-02",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Europa",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Fort de France",
+      "preco_usd": 568.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12251514-msc-msc-world-europa-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-31",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Europa",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Pointe a pitre",
+      "preco_usd": 1203.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12258439-msc-msc-world-europa-caribe": {
       "tentativas": 1
     },
@@ -4415,6 +5173,18 @@
       "porto": null,
       "porto_original": "Bridgetown",
       "preco_usd": 1980.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12258453-msc-msc-world-europa-caribe": {
+      "cabine": "interna",
+      "data": "2027-02-09",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Europa",
+      "noites": 14,
+      "porto": null,
+      "porto_original": "Bridgetown",
+      "preco_usd": 2148.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -4531,6 +5301,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12265339-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-10",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 749.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12279039-royal-caribbean-liberty-of-the-seas-caribe": {
       "cabine": "interna",
       "data": "2027-08-12",
@@ -4640,7 +5422,7 @@
     "https://www.123cruzeiros.com.br/f-12349847-royal-caribbean-explorer-of-the-seas-caribe": {
       "cabine": "interna",
       "data": "2027-11-15",
-      "lida_em": "2026-12-11",
+      "lida_em": "2026-12-12",
       "navio": "Explorer of the Seas",
       "noites": 6,
       "porto": "Fort Lauderdale",
@@ -4805,7 +5587,7 @@
     "https://www.123cruzeiros.com.br/f-12383078-royal-caribbean-harmony-of-the-seas-caribe": {
       "cabine": "interna",
       "data": "2027-12-04",
-      "lida_em": "2026-12-11",
+      "lida_em": "2026-12-12",
       "navio": "Harmony of the Seas",
       "noites": 7,
       "porto": "Port Canaveral",
@@ -4886,6 +5668,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12572334-msc-msc-seaside-caribe": {
+      "cabine": "interna",
+      "data": "2027-03-15",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Seaside",
+      "noites": 7,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 563.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12572393-royal-caribbean-symphony-of-the-seas-caribe": {
       "cabine": "interna",
       "data": "2028-03-25",
@@ -4934,6 +5728,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12596280-norwegian-cruise-line-norwegian-epic-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-03",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Epic",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 589.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12596308-norwegian-cruise-line-norwegian-sun-caribe": {
       "cabine": "interna",
       "data": "2027-01-25",
@@ -4970,6 +5776,54 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12596553-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2027-11-20",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1389.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12596567-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-29",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1169.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12596574-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2028-02-12",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1209.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12596581-norwegian-cruise-line-norwegian-prima-caribe": {
+      "cabine": "interna",
+      "data": "2028-03-18",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Prima",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "San Juan",
+      "preco_usd": 1174.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12596602-norwegian-cruise-line-norwegian-gem-caribe": {
       "cabine": "externa",
       "data": "2026-12-28",
@@ -4979,6 +5833,42 @@
       "porto": null,
       "porto_original": "Tampa",
       "preco_usd": 1779.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12596609-norwegian-cruise-line-norwegian-gem-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-04",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Gem",
+      "noites": 10,
+      "porto": null,
+      "porto_original": "Tampa",
+      "preco_usd": 989.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12596728-norwegian-cruise-line-norwegian-viva-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-10",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Viva",
+      "noites": 3,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 399.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12596735-norwegian-cruise-line-norwegian-viva-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-03",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Viva",
+      "noites": 3,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 399.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -5051,6 +5941,18 @@
       "porto": "Miami",
       "porto_original": "Miami",
       "preco_usd": 1159.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12596868-norwegian-cruise-line-norwegian-joy-caribe": {
+      "cabine": "interna",
+      "data": "2028-03-17",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Joy",
+      "noites": 9,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 1169.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -5196,6 +6098,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12733802-norwegian-cruise-line-norwegian-aqua-caribe": {
+      "cabine": "interna",
+      "data": "2028-10-13",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Aqua",
+      "noites": 3,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 379.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12733820-norwegian-cruise-line-norwegian-gem-caribe": {
       "cabine": "interna",
       "data": "2028-03-29",
@@ -5244,6 +6158,54 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12734366-norwegian-cruise-line-norwegian-luna-caribe": {
+      "cabine": "interna",
+      "data": "2028-04-05",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Luna",
+      "noites": 10,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 1334.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12734390-norwegian-cruise-line-norwegian-escape-caribe": {
+      "cabine": "interna",
+      "data": "2028-04-22",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Escape",
+      "noites": 8,
+      "porto": null,
+      "porto_original": "Galveston",
+      "preco_usd": 869.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12741902-norwegian-cruise-line-norwegian-escape-caribe": {
+      "cabine": "interna",
+      "data": "2027-06-09",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Escape",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 639.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12741938-norwegian-cruise-line-norwegian-aura-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-04",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Aura",
+      "noites": 7,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 899.0,
+      "relevante": true,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12745141-norwegian-cruise-line-norwegian-gem-caribe": {
       "indisponivel": true,
       "relevante": false,
@@ -5273,6 +6235,30 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12776571-msc-msc-world-asia-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-29",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Asia",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Fort de France",
+      "preco_usd": 912.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12776577-msc-msc-world-asia-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-05",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Asia",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Pointe a pitre",
+      "preco_usd": 912.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12776613-msc-msc-world-asia-caribe": {
       "cabine": "interna",
       "data": "2028-01-15",
@@ -5294,6 +6280,30 @@
       "porto": null,
       "porto_original": "Pointe a pitre",
       "preco_usd": 878.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12776649-msc-msc-world-asia-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-01",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Asia",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Fort de France",
+      "preco_usd": 912.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12776655-msc-msc-world-asia-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-02",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Asia",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Pointe a pitre",
+      "preco_usd": 912.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -5342,6 +6352,30 @@
       "porto": null,
       "porto_original": "Pointe a pitre",
       "preco_usd": 1158.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12776769-msc-msc-world-asia-caribe": {
+      "cabine": "interna",
+      "data": "2028-03-11",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Asia",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Fort de France",
+      "preco_usd": 990.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12776775-msc-msc-world-asia-caribe": {
+      "cabine": "interna",
+      "data": "2028-03-12",
+      "lida_em": "2026-12-12",
+      "navio": "MSC World Asia",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Pointe a pitre",
+      "preco_usd": 990.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -5492,6 +6526,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-12808505-msc-msc-magnifica-caribe": {
+      "cabine": "interna",
+      "data": "2027-03-16",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Magnifica",
+      "noites": 50,
+      "porto": null,
+      "porto_original": "Sydney",
+      "preco_usd": 7393.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-12855142-norwegian-cruise-line-norwegian-pearl-caribe": {
       "cabine": "interna",
       "data": "2027-12-13",
@@ -5501,6 +6547,30 @@
       "porto": null,
       "porto_original": "Philadelphie",
       "preco_usd": 1029.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12855160-norwegian-cruise-line-norwegian-dawn-caribe": {
+      "cabine": "interna",
+      "data": "2028-03-11",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Dawn",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Jacksonville",
+      "preco_usd": 519.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-12855178-norwegian-cruise-line-norwegian-epic-caribe": {
+      "cabine": "interna",
+      "data": "2027-11-18",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Epic",
+      "noites": 8,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 884.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -5851,6 +6921,54 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-6536039-norwegian-cruise-line-norwegian-joy-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-04",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Joy",
+      "noites": 4,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 309.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-6536135-norwegian-cruise-line-norwegian-viva-caribe": {
+      "cabine": "interna",
+      "data": "2028-02-21",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Viva",
+      "noites": 4,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 469.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-6536351-norwegian-cruise-line-norwegian-epic-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-28",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Epic",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 669.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-6975064-norwegian-cruise-line-norwegian-epic-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-17",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Epic",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 669.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-7335007-royal-caribbean-oasis-of-the-seas-caribe": {
       "cabine": "interna",
       "data": "2027-04-23",
@@ -5896,6 +7014,30 @@
       "porto": "Port Canaveral",
       "porto_original": "Porto Canaveral",
       "preco_usd": 1400.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-7420050-norwegian-cruise-line-norwegian-getaway-caribe": {
+      "cabine": "interna",
+      "data": "2027-04-19",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Getaway",
+      "noites": 4,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 279.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-7420116-norwegian-cruise-line-norwegian-breakaway-caribe": {
+      "cabine": "interna",
+      "data": "2028-03-06",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Breakaway",
+      "noites": 4,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 409.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -6082,6 +7224,18 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-8468462-norwegian-cruise-line-norwegian-joy-caribe": {
+      "cabine": "interna",
+      "data": "2027-02-22",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Joy",
+      "noites": 4,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 299.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-8671265-royal-caribbean-star-of-the-seas-caribe": {
       "indisponivel": true,
       "relevante": false,
@@ -6123,6 +7277,42 @@
       "relevante": false,
       "tentativas": 0
     },
+    "https://www.123cruzeiros.com.br/f-9294568-norwegian-cruise-line-norwegian-aqua-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-31",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Aqua",
+      "noites": 7,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 679.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-9294575-norwegian-cruise-line-norwegian-luna-caribe": {
+      "cabine": "interna",
+      "data": "2028-01-09",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Luna",
+      "noites": 7,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 804.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-9294645-norwegian-cruise-line-norwegian-aqua-caribe": {
+      "cabine": "interna",
+      "data": "2027-09-05",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Aqua",
+      "noites": 7,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 879.0,
+      "relevante": false,
+      "tentativas": 0
+    },
     "https://www.123cruzeiros.com.br/f-9342449-norwegian-cruise-line-norwegian-viva-caribe": {
       "cabine": "interna",
       "data": "2027-01-09",
@@ -6132,6 +7322,54 @@
       "porto": null,
       "porto_original": "Galveston",
       "preco_usd": 499.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-9342561-norwegian-cruise-line-norwegian-bliss-caribe": {
+      "cabine": "interna",
+      "data": "2027-02-01",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Bliss",
+      "noites": 12,
+      "porto": null,
+      "porto_original": "Nova Iorque",
+      "preco_usd": 1269.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-9342568-norwegian-cruise-line-norwegian-bliss-caribe": {
+      "cabine": "interna",
+      "data": "2027-11-08",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Bliss",
+      "noites": 12,
+      "porto": null,
+      "porto_original": "Nova Iorque",
+      "preco_usd": 1469.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-9342582-norwegian-cruise-line-norwegian-bliss-caribe": {
+      "cabine": "interna",
+      "data": "2027-03-01",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Bliss",
+      "noites": 12,
+      "porto": null,
+      "porto_original": "Nova Iorque",
+      "preco_usd": 1699.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-9365764-norwegian-cruise-line-norwegian-escape-caribe": {
+      "cabine": "interna",
+      "data": "2027-01-06",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Escape",
+      "noites": 9,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 869.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -6284,6 +7522,18 @@
       "porto": "Miami",
       "porto_original": "Miami",
       "preco_usd": 1144.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-9425618-norwegian-cruise-line-norwegian-getaway-caribe": {
+      "cabine": "interna",
+      "data": "2027-03-03",
+      "lida_em": "2026-12-12",
+      "navio": "Norwegian Getaway",
+      "noites": 5,
+      "porto": null,
+      "porto_original": "Orlando",
+      "preco_usd": 349.0,
       "relevante": false,
       "tentativas": 0
     },
@@ -6549,6 +7799,18 @@
       "porto": "Miami",
       "porto_original": "Miami",
       "preco_usd": 1307.0,
+      "relevante": false,
+      "tentativas": 0
+    },
+    "https://www.123cruzeiros.com.br/f-9991071-msc-msc-poesia-caribe": {
+      "cabine": "interna",
+      "data": "2027-12-02",
+      "lida_em": "2026-12-12",
+      "navio": "MSC Poesia",
+      "noites": 21,
+      "porto": "Miami",
+      "porto_original": "Miami",
+      "preco_usd": 1875.0,
       "relevante": false,
       "tentativas": 0
     },
