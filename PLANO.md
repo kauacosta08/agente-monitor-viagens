@@ -47,12 +47,12 @@ Teste em 09/12/2026: o Travelpayouts devolveu 0 ofertas para FLN → MIA/MCO/FLL
 
 📝 Checklist de Preparação (fazer antes de começar a Fase 1)
 
-[ ] Conta Google com verificação em 2 etapas ativa (para gerar a senha de app do Gmail)
-[ ] Conta no Google AI Studio (chave do Gemini)
-[ ] Conta no Travelpayouts, com o programa Aviasales conectado (token da API)
-[ ] Conta no SerpApi (chave da API)
-[ ] Conta no GitHub e o nome do repositório definido
-[ ] Python 3.11+ e Git instalados no computador
+[x] Conta Google com verificação em 2 etapas ativa (para gerar a senha de app do Gmail)
+[x] Conta no Google AI Studio (chave do Gemini)
+[x] Conta no Travelpayouts, com o programa Aviasales conectado (token da API)
+[x] Conta no SerpApi (chave da API)
+[x] Conta no GitHub e o nome do repositório definido
+[x] Python 3.11+ e Git instalados no computador
 
 🗺️ Roadmap de Desenvolvimento (Passo a Passo)
 
