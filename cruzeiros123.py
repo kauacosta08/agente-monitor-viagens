@@ -111,7 +111,7 @@ def e_relevante(saida: dict) -> bool:
     )
 
 
-OK, INDISPONIVEL, FALHA = "ok", "indisponivel", "falha"
+OK, INDISPONIVEL, FALHA, IRRELEVANTE = "ok", "indisponivel", "falha", "irrelevante"
 
 
 def classificar(html: str) -> tuple[str, dict | None]:
@@ -127,6 +127,11 @@ def classificar(html: str) -> tuple[str, dict | None]:
     titulo = RE_TITULO.search(html)
     texto_titulo = titulo.group(1) if titulo else ""
     if "a partir de" in texto_titulo:
+        porto = RE_PORTO_TITULO.search(re.sub(r"\s+", " ", texto_titulo))
+        if porto and normalizar_porto(porto.group(1)) is None:
+            # Sai de um porto que não é Miami/Canaveral/Lauderdale: não interessa, mesmo que o layout
+            # seja diferente. Não vale insistir nem contar como falha.
+            return IRRELEVANTE, None
         return FALHA, None
     return INDISPONIVEL, None
 
@@ -166,6 +171,9 @@ def coletar(cache: dict, lote_novas: int = LOTE_NOVAS_123, hoje: date | None = N
             indisponiveis += 1
             entrada["relevante"] = False  # a saída deixou de existir: nunca mais é lida
             entrada["indisponivel"] = True
+            continue
+        if status == IRRELEVANTE:
+            entrada["relevante"] = False  # porto fora da lista: nunca mais é lida
             continue
         if status == FALHA:
             falhas += 1

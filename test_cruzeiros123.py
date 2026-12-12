@@ -16,6 +16,12 @@ HTML_LAYOUT_NOVO = (
 )
 
 
+HTML_PORTO_FORA = (
+    "<html><head><title>Cruzeiro Caraíbas com saída de Pointe a pitre, em Pointe a pitre a partir de US$ 4536 "
+    "a bordo do MSC World Europa</title></head><body>layout diferente</body></html>"
+)
+
+
 def testa_extracao_de_uma_saida():
     s = c.extrair_saida(HTML_OK)
     assert s == {
@@ -28,6 +34,8 @@ def testa_classificacao_das_paginas():
     assert c.classificar(HTML_OK)[0] == c.OK
     assert c.classificar(HTML_GENERICO) == (c.INDISPONIVEL, None)  # saída que deixou de existir
     assert c.classificar(HTML_LAYOUT_NOVO) == (c.FALHA, None)  # parece saída, mas o layout mudou
+    # porto fora da lista: descartada de uma vez, sem contar como falha (mesmo com layout diferente)
+    assert c.classificar(HTML_PORTO_FORA) == (c.IRRELEVANTE, None)
 
 
 def testa_filtro_de_urls_do_sitemap():

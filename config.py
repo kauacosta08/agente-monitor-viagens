@@ -65,7 +65,7 @@ SITEMAP_CRUZEIROS = "https://cruiseweb.com/cruises-sitemap.xml"
 # Segunda fonte: 123 Cruzeiros (uma página por saída, com data e preço da cabine interna, em USD).
 # O robots.txt proíbe a busca (/search?), mas permite as páginas /f-... e publica o sitemap.
 SITEMAP_123 = "https://www.123cruzeiros.com.br/sitemaps/br/sitemap-produtos.xml"
-LOTE_NOVAS_123 = 60  # páginas novas lidas por execução (cada uma pesa ~1 MB; lidas uma vez só)
+LOTE_NOVAS_123 = 100 # páginas novas lidas por execução (cada uma pesa ~1 MB; lidas uma vez só)
 TENTATIVAS_123 = 3  # depois de 3 falhas seguidas a página é abandonada
 GEMINI_MODELO = "gemini-3.5-flash-lite"  # só entra se a leitura direta do preço falhar
 
