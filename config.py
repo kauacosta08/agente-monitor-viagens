@@ -79,7 +79,9 @@ PORTOS_CRUZEIRO = {  # trecho da URL -> nome para o e-mail
 }
 JANELA_CRUZEIRO = ("2027-11-15", "2027-12-10")  # data de embarque
 TOLERANCIA_DIAS_CRUZEIRO = 3  # aceita saídas até 3 dias fora da janela (ex.: 14/11 e 12/12)
-MAX_CARTOES_CRUZEIRO = 8  # roteiros além disso vão numa lista resumida no fim do e-mail
+DIA_DO_RESUMO = 6  # resumo semanal por e-mail: 0 = segunda ... 6 = domingo (horário de Brasília)
+RESUMO_TOP_CRUZEIROS = 6  # quantos cruzeiros aparecem no resumo semanal
+MAX_CARTOES_CRUZEIRO = 8 # roteiros além disso vão numa lista resumida no fim do e-mail
 DIAS_IGNORAR_ROTEIRO = 7  # roteiro sem saída na janela só é consultado de novo depois disso
 SITEMAP_CRUZEIROS = "https://cruiseweb.com/cruises-sitemap.xml"
 # Segunda fonte: 123 Cruzeiros (uma página por saída, com data e preço da cabine interna, em USD).

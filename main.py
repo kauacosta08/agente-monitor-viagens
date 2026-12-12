@@ -4,6 +4,8 @@ Uso:
     python main.py                  # execução normal (grava o histórico e envia e-mail se houver alerta)
     python main.py --dry-run        # só mostra o que faria: não grava histórico nem envia e-mail
     python main.py --dry-run --sem-voos   # testa só os cruzeiros, sem gastar buscas do SerpApi
+    python main.py --dry-run --sem-voos --resumo-agora   # mostra o resumo semanal sem enviar
+O resumo semanal é enviado sozinho aos domingos (horário de Brasília).
 """
 
 import argparse
@@ -18,6 +20,7 @@ import cruzeiros123
 import historico
 import notificacao
 import regras
+import resumo
 import voos
 from config import CONSULTAS_SERPAPI_POR_EXECUCAO, DIAS_IGNORAR_ROTEIRO, PASTA
 
@@ -236,6 +239,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true", help="não grava histórico nem envia e-mail")
     parser.add_argument("--sem-voos", action="store_true", help="pula os voos (não gasta buscas do SerpApi)")
+    parser.add_argument("--resumo-agora", action="store_true", help="gera o resumo semanal já, mesmo fora do domingo")
     args = parser.parse_args()
 
     load_dotenv(PASTA / ".env")
@@ -279,6 +283,25 @@ def main() -> int:
             print("E-mail de alertas enviado.")
     else:
         print("Nenhum alerta nesta execução.")
+
+    if args.resumo_agora or resumo.deve_enviar(estado):
+        dados_resumo = resumo.montar(estado)
+        if not dados_resumo["cambio"]:
+            print("Resumo semanal adiado: ainda não há cotação do dólar no histórico.")
+        elif args.dry_run:
+            print("\n(dry-run) Assunto: " + notificacao.montar_assunto_resumo(dados_resumo))
+            print(notificacao.formatar_resumo(dados_resumo))
+        else:
+            try:
+                notificacao.enviar_email(
+                    notificacao.montar_assunto_resumo(dados_resumo),
+                    notificacao.formatar_resumo(dados_resumo),
+                    notificacao.formatar_resumo_html(dados_resumo),
+                )
+                resumo.registrar_envio(estado, dados_resumo)  # só marca como enviado se o e-mail saiu
+                print("E-mail do resumo semanal enviado.")
+            except Exception as erro:  # o resumo falhar não pode derrubar o resto; tenta de novo na próxima rodada
+                print(f"Não foi possível enviar o resumo semanal: {erro}")
 
     if falhas_totais and not args.dry_run:
         try:

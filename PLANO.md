@@ -86,6 +86,9 @@ Teste em 09/12/2026: o Travelpayouts devolveu 0 ofertas para FLN → MIA/MCO/FLL
 [x] Criar a função de câmbio: converte USD para BRL pela cotação do dia (AwesomeAPI)
 [x] Testar os cruzeiros com dados reais: 28 roteiros com saída na janela e 7 abaixo da meta, o mais barato MSC Grandiosa (7 noites, Port Canaveral) a partir de R$ 2.209 (10/12/2026)
 [x] Segunda fonte de cruzeiros: 123 Cruzeiros (só páginas /f-... pelo sitemap, nunca a busca; preço por saída em USD; cache no historico.json, chave "f123"). Testado na nuvem em 10/12/2026: 291 saídas listadas, 60 lidas por execução, 0 falhas. Em 11/12/2026 o sitemap já tinha 971 saídas (o site vai publicando mais), então o lote subiu para 100 por execução (cadastro completo em ~3 dias) e páginas de portos fora da lista (ex.: Pointe-à-Pitre) são descartadas de uma vez, sem contar como falha. Primeiros alertas reais: MSC Seashore 14/11/2027 (US$ 500) e 05/12/2027 (US$ 632), conferidos com o The Cruise Web.
+[x] Meta de preço do cruzeiro por categoria do navio (novo R$ 3.600, moderno R$ 3.000, antigo R$ 2.500), decidida em 11/12/2026
+[x] Resumo semanal por e-mail (resumo.py): todo domingo de manhã (horário de Brasília), com os 6 cruzeiros mais bem posicionados em relação à meta, a variação desde o resumo anterior e a situação dos voos. Só lê o historico.json (não gasta busca). Se o e-mail falhar, a rodada seguinte tenta de novo; o teste local é `python main.py --dry-run --sem-voos --resumo-agora`.
+[x] README.md para quem abrir o repositório (portfólio)
 [x] Confirmar que o GitHub Actions consegue ler o site da revendedora (execução na nuvem, 10/12/2026). Lição: a AwesomeAPI de câmbio devolve 429 para os servidores do GitHub, então o câmbio tem 3 fontes (AwesomeAPI, Frankfurter, ExchangeRate-API) e usa a última cotação salva se todas falharem.
 [x] Criar o arquivo historico.json para salvar o menor preço já encontrado por rota e evitar alertas repetidos (historico.py; o arquivo é criado na primeira execução real)
 [x] Criar o módulo de e-mail que envia o resumo das ofertas encontradas (notificacao.py)
@@ -128,6 +131,8 @@ agente-monitor-viagens/
 ├── cruzeiros123.py            # Segunda fonte de cruzeiros: 123 Cruzeiros (preço por saída)
 ├── test_cruzeiros.py          # Testes offline dos cruzeiros (o GitHub roda a cada execução)
 ├── test_cruzeiros123.py       # Testes offline do 123 Cruzeiros (o GitHub roda a cada execução)
+├── resumo.py                  # Resumo semanal (domingo): lê só o historico.json
+├── test_resumo.py             # Testes offline do resumo semanal
 └── scripts/
     ├── teste_email.py         # Testa só o envio de e-mail (diagnóstico da senha de app)
     └── teste_email_voos.py    # Envia e-mail de teste com preços reais (gasta 3 buscas do SerpApi)

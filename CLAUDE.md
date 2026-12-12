@@ -21,6 +21,8 @@ Leia o PLANO.md antes de qualquer coisa: ele tem as metas, a stack e o roadmap p
 - Travelpayouts quase não tem dados de FLN (só preços pesquisados nas últimas 48 h), então serve de termômetro saindo de GRU. A busca principal de FLN é no SerpApi.
 - Google Flights ainda não vende nov/dez de 2027 (testado em 09/12/2026): o agente trata "sem tarifa" como normal e avisa quando as datas abrirem.
 
+- Resumo semanal por e-mail todo domingo (resumo.py; estado["resumo"] no historico.json guarda a data e os preços para mostrar a variação). Para testar: `python main.py --dry-run --sem-voos --resumo-agora`.
+
 ## Nuvem
 - Repositório: https://github.com/kauacosta08/agente-monitor-viagens (público). O workflow roda às 09:00 e 21:00 de Brasília e também manualmente (aba Actions).
 - Ferramentas instaladas no PC: Git e GitHub CLI (gh, em C:\Program Files\GitHub CLI\gh.exe), com login de kauacosta08.

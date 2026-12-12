@@ -360,6 +360,140 @@ def formatar_alertas_html(voos: list[dict], cruzeiros: list[dict] | None = None,
 </body></html>"""
 
 
+# --- Resumo semanal ----------------------------------------------------------
+
+def _variacao_txt(variacao: float | None) -> str:
+    if variacao is None:
+        return "novo"
+    if abs(variacao) < 0.005:
+        return "= igual"
+    return f"{'▼' if variacao < 0 else '▲'} {abs(variacao):.0%}"
+
+
+def _vs_meta_txt(vs_meta: float) -> str:
+    return f"{abs(vs_meta):.0%} abaixo da meta" if vs_meta < 0 else f"{vs_meta:.0%} acima da meta"
+
+
+def _descricao_saida(item: dict) -> str:
+    if item.get("data"):
+        return f"saída {data_br(item['data'])}, cabine {item.get('cabine') or 'interna'}"
+    return "menor preço do roteiro, pode ser de outra data (confira)"
+
+
+def _semana_txt(item: dict, dados: dict) -> str:
+    """' · semana: ▼ 5%' (vazio no primeiro resumo, quando ainda não há com o que comparar)."""
+    if not dados["tem_resumo_anterior"]:
+        return ""
+    return f" · semana: {_variacao_txt(item['variacao'])}"
+
+
+def montar_assunto_resumo(dados: dict) -> str:
+    melhor = dados["cruzeiros"][0] if dados["cruzeiros"] else None
+    partes = ["📋 Resumo semanal"]
+    if melhor:
+        partes.append(f"melhor cruzeiro {brl(melhor['preco_brl'])} ({melhor['navio']})")
+    partes.append("voos: " + (f"a partir de {brl(dados['voos']['melhores'][0]['preco'])}" if dados["voos"]["melhores"]
+                              else "datas ainda sem tarifa"))
+    return " · ".join(partes)
+
+
+def formatar_resumo(dados: dict) -> str:
+    voos = dados["voos"]
+    linhas = [f"RESUMO SEMANAL ({data_br(dados['data'])})", ""]
+    linhas.append(f"CRUZEIROS: {dados['total_cruzeiros']} roteiros/saídas na janela; "
+                  f"{dados['abaixo_da_meta']} abaixo da meta do navio. Câmbio R$ {dados['cambio']:.2f}.")
+    linhas.append("Os melhores em relação à meta (por pessoa, taxas incluídas, preço 'a partir de'):")
+    for i in dados["cruzeiros"]:
+        linhas.append(
+            f"  - {i['navio']} ({i['categoria']}) · {i['noites']} noites de {i['porto']} · {_descricao_saida(i)}: "
+            f"{brl(i['preco_brl'])} ({_vs_meta_txt(i['vs_meta'])}){_semana_txt(i, dados)}"
+        )
+        linhas.append(f"    fonte: {i['fonte']} · {i['url']}")
+    linhas += ["", "VOOS:"]
+    if voos["melhores"]:
+        for v in voos["melhores"]:
+            linhas.append(f"  - {nome_destino(v['destino'])}: menor preço visto {brl(v['preco'])} por pessoa "
+                          f"(ida {data_br(v['ida'])}, volta {data_br(v['volta'])})")
+    else:
+        linhas.append(f"  Ainda sem tarifas para as datas de nov/dez de 2027 ({voos['consultadas']} combinações "
+                      "consultadas). O agente avisa quando o Google Flights abrir essas datas.")
+    return "\n".join(linhas)
+
+
+def formatar_resumo_html(dados: dict) -> str:
+    voos = dados["voos"]
+
+    linhas_cruz = ""
+    for i in dados["cruzeiros"]:
+        abaixo = i["vs_meta"] < 0
+        cor = VERDE if abaixo else CINZA
+        variacao = i["variacao"]
+        cor_var = CINZA if variacao is None or abs(variacao) < 0.005 else (VERDE if variacao < 0 else "#c92a2a")
+        linhas_cruz += f"""
+          <tr><td style="padding:12px 0;border-top:1px solid #e5e7eb;">
+            <div style="font-size:15px;font-weight:bold;color:#111827;">{escape(i['navio'])}
+              <span style="font-weight:normal;font-size:12px;color:{CINZA};">· navio {escape(i['categoria'])}</span></div>
+            <div style="font-size:13px;color:#374151;">{i['noites']} noites de {escape(i['porto'])} · {escape(_descricao_saida(i))}</div>
+            <div style="margin-top:4px;">
+              <span style="font-size:22px;font-weight:bold;color:{cor};">{brl(i['preco_brl'])}</span>
+              <span style="font-size:13px;color:{cor};"> · {escape(_vs_meta_txt(i['vs_meta']))} ({brl(i['teto_brl'])})</span>
+              <span style="font-size:13px;color:{cor_var};">{escape(_semana_txt(i, dados))}</span>
+            </div>
+            <div style="font-size:12px;color:{CINZA};">Fonte: {escape(i['fonte'])} ·
+              <a href="{escape(i['url'])}" style="color:{AZUL};">ver</a></div>
+          </td></tr>"""
+    if not linhas_cruz:
+        linhas_cruz = '<tr><td style="font-size:14px;color:#374151;">Nenhum cruzeiro na janela por enquanto.</td></tr>'
+
+    if voos["melhores"]:
+        corpo_voos = "".join(
+            f'<div style="font-size:14px;color:#374151;margin:4px 0;">✈️ <b>{escape(nome_destino(v["destino"]))}</b>: '
+            f'menor preço visto <b>{brl(v["preco"])}</b> por pessoa (ida {data_br(v["ida"])}, volta {data_br(v["volta"])})</div>'
+            for v in voos["melhores"]
+        )
+    else:
+        corpo_voos = (
+            '<div style="font-size:14px;color:#374151;">Ainda sem tarifas para as datas de nov/dez de 2027 '
+            f'({voos["consultadas"]} combinações já consultadas). O Google Flights ainda não abriu essas datas; '
+            "o agente avisa assim que abrir.</div>"
+        )
+
+    nota_semana = "" if dados["tem_resumo_anterior"] else (
+        '<div style="font-size:12px;color:#6b7280;margin-top:8px;">Este é o primeiro resumo: a variação da semana '
+        "aparece a partir do próximo.</div>"
+    )
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background:#eef1f5;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background:#eef1f5;">
+    <tr><td align="center" style="padding:20px 10px;">
+      <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;">
+        <tr><td style="background:{AZUL};border-radius:12px 12px 0 0;padding:24px 22px;">
+          <div style="font-size:24px;font-weight:bold;color:#ffffff;">📋 RESUMO DA SEMANA</div>
+          <div style="font-size:14px;color:#dbeafe;margin-top:4px;">
+            {data_br(dados['data'])} · dólar R$ {dados['cambio']:.2f} · {dados['abaixo_da_meta']} de {dados['total_cruzeiros']} cruzeiros abaixo da meta do navio
+          </div>
+        </td></tr>
+        <tr><td style="height:16px;"></td></tr>
+        <tr><td style="padding:0 0 16px 0;"><div style="background:#ffffff;border-radius:12px;padding:18px 22px;">
+          <div style="font-size:16px;font-weight:bold;color:#111827;margin-bottom:6px;">🚢 Cruzeiros: os melhores em relação à meta</div>
+          <div style="font-size:12px;color:{CINZA};">Por pessoa, taxas incluídas, preço "a partir de" (em geral cabine interna).</div>
+          <table width="100%" cellpadding="0" cellspacing="0" style="margin-top:6px;">{linhas_cruz}</table>
+          {nota_semana}
+        </div></td></tr>
+        <tr><td style="padding:0 0 16px 0;"><div style="background:#ffffff;border-radius:12px;padding:18px 22px;">
+          <div style="font-size:16px;font-weight:bold;color:#111827;margin-bottom:8px;">✈️ Voos</div>
+          {corpo_voos}
+        </div></td></tr>
+        <tr><td style="font-size:12px;color:{CINZA};text-align:center;padding:8px 0 0 0;">
+          Agente Monitor de Viagens · resumo enviado todo domingo; alertas de oferta continuam chegando na hora.
+        </td></tr>
+      </table>
+    </td></tr>
+  </table>
+</body></html>"""
+
+
 # --- Envio -------------------------------------------------------------------
 
 def enviar_email(assunto: str, corpo: str, corpo_html: str | None = None) -> None:
