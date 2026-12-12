@@ -1,7 +1,7 @@
 """Testes offline dos cruzeiros (sem rede). Rode com: python test_cruzeiros.py"""
 
 import cruzeiros
-from regras import ABAIXO_DO_TETO, QUEDA_15, avaliar_cruzeiro, nova_entrada
+from regras import ABAIXO_DO_TETO, QUEDA_15, avaliar_cruzeiro, categoria_do_navio, nova_entrada, teto_cruzeiro
 
 BASE = "https://cruiseweb.com/cruise-lines"
 
@@ -53,12 +53,26 @@ def testa_janela_com_tolerancia():
 
 def testa_alerta_de_cruzeiro_pelo_preco_em_reais():
     entrada = nova_entrada()
-    motivos, _ = avaliar_cruzeiro(entrada, preco_usd=529, preco_brl=3003)  # meta: R$ 3.600
+    motivos, _ = avaliar_cruzeiro(entrada, preco_usd=529, preco_brl=2900, navio="MSC Seashore")  # meta: R$ 3.000
     assert ABAIXO_DO_TETO in motivos
-    motivos, _ = avaliar_cruzeiro(entrada, preco_usd=529, preco_brl=3003)
+    motivos, _ = avaliar_cruzeiro(entrada, preco_usd=529, preco_brl=2900, navio="MSC Seashore")
     assert motivos == []  # não repete o mesmo alerta
-    motivos, _ = avaliar_cruzeiro(nova_entrada(), preco_usd=700, preco_brl=3900)
+    motivos, _ = avaliar_cruzeiro(nova_entrada(), preco_usd=700, preco_brl=3900, navio="MSC World America")
     assert ABAIXO_DO_TETO not in motivos
+
+
+def testa_teto_depende_da_categoria_do_navio():
+    # nomes das duas fontes: "Msc World America" (The Cruise Web) e "MSC World America" (123 Cruzeiros)
+    assert categoria_do_navio("Msc World America") == categoria_do_navio("MSC World America") == "novo"
+    assert categoria_do_navio("MSC Seashore") == "moderno"
+    assert categoria_do_navio("Independence Of The Seas") == "antigo"
+    assert categoria_do_navio("Navio Que Nao Conheco") == "moderno"  # desconhecido: faixa do meio
+    assert categoria_do_navio(None) == "moderno"
+    assert teto_cruzeiro("MSC World America") > teto_cruzeiro("MSC Seashore") > teto_cruzeiro("MSC Opera")
+    # o mesmo preço (R$ 3.400) é bom num navio novo, mas não no Seashore nem num navio antigo
+    for navio, esperado in (("MSC World America", True), ("MSC Seashore", False), ("MSC Opera", False)):
+        motivos, _ = avaliar_cruzeiro(nova_entrada(), preco_usd=600, preco_brl=3400, navio=navio)
+        assert (ABAIXO_DO_TETO in motivos) is esperado, navio
 
 
 def testa_queda_de_15_usa_dolar_e_nao_o_cambio():

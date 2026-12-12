@@ -13,6 +13,7 @@ from config import (
     PASSAGEIROS,
     QUEDA_PROMO,
     TETO_CRUZEIRO_BRL,
+    TETOS_CRUZEIRO_BRL,
     TETO_VOO_BRL,
 )
 from regras import ABAIXO_DO_TETO, DATAS_ABERTAS, QUEDA_15
@@ -65,7 +66,8 @@ def selos(item: dict) -> list[tuple[str, str]]:
         if item.get("melhor"):
             lista.append((f"🔥 ABAIXO DA META (−{brl(TETO_VOO_BRL - item['melhor']['preco'])})", VERDE))
         elif item.get("preco_brl"):
-            lista.append((f"🔥 ABAIXO DA META (−{brl(TETO_CRUZEIRO_BRL - item['preco_brl'])})", VERDE))
+            teto = item.get("teto_brl", TETO_CRUZEIRO_BRL)
+            lista.append((f"🔥 ABAIXO DA META (−{brl(teto - item['preco_brl'])})", VERDE))
     if QUEDA_15 in item["motivos"]:
         queda = percentual_queda(item)
         texto = f"📉 QUEDA DE {queda:.0%} SOBRE A MÉDIA" if queda else "📉 PROMOÇÃO"
@@ -151,10 +153,18 @@ def _detalhes_cruzeiro(item: dict) -> dict:
             "botao": botao, "ref_txt": ref_txt, "ref_url": ref["url"] if ref else ""}
 
 
+def _texto_categoria(item: dict) -> str:
+    """' · navio novo (meta R$ 3.600)': mostra com que régua o navio foi avaliado."""
+    if not item.get("categoria") or not item.get("teto_brl"):
+        return ""
+    return f" · navio {item['categoria']} (meta {brl(item['teto_brl'])})"
+
+
 def _texto_cruzeiro(item: dict) -> list[str]:
     d = _detalhes_cruzeiro(item)
     linhas = [
-        f"{item['linha']} | {item['navio']} | {item['noites']} noites saindo de {item['porto']} (fonte: {d['fonte']})",
+        f"{item['linha']} | {item['navio']} | {item['noites']} noites saindo de {item['porto']} "
+        f"(fonte: {d['fonte']}{_texto_categoria(item)})",
         f"  >> a partir de {brl(item['preco_brl'])} por pessoa, taxas incluídas "
         f"({usd(item['preco_usd'])} x câmbio R$ {item['cambio']:.2f})",
         f"  {d['saidas_txt']}",
@@ -271,7 +281,7 @@ def _cartao_cruzeiro_html(item: dict) -> str:
           <div style="font-size:20px;font-weight:bold;color:#111827;">
             🚢 {escape(item['linha'])} <span style="font-weight:normal;color:{CINZA};">· {escape(item['navio'])}</span>
           </div>
-          <div style="font-size:12px;color:{CINZA};">Fonte: {escape(d['fonte'])}</div>
+          <div style="font-size:12px;color:{CINZA};">Fonte: {escape(d['fonte'])}{escape(_texto_categoria(item))}</div>
           <div style="font-size:14px;color:#374151;margin:4px 0 14px 0;">
             {item['noites']} noites · saindo de <b>{escape(item['porto'])}</b><br>
             {d['saidas_html']}
@@ -335,7 +345,7 @@ def formatar_alertas_html(voos: list[dict], cruzeiros: list[dict] | None = None,
         <tr><td style="background:{AZUL};border-radius:12px 12px 0 0;padding:24px 22px;">
           <div style="font-size:26px;font-weight:bold;color:#ffffff;">✈️🚢 ALERTA DE VIAGEM</div>
           <div style="font-size:14px;color:#dbeafe;margin-top:4px;">
-            Metas por pessoa: voo {brl(TETO_VOO_BRL)} (ida e volta) · cruzeiro {brl(TETO_CRUZEIRO_BRL)} (com taxas)
+            Metas por pessoa: voo {brl(TETO_VOO_BRL)} (ida e volta) · cruzeiro até {brl(TETOS_CRUZEIRO_BRL['novo'])} em navio novo, {brl(TETOS_CRUZEIRO_BRL['moderno'])} em moderno, {brl(TETOS_CRUZEIRO_BRL['antigo'])} em mais antigo (com taxas)
           </div>
         </td></tr>
         <tr><td style="height:16px;"></td></tr>

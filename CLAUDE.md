@@ -12,7 +12,7 @@ Leia o PLANO.md antes de qualquer coisa: ele tem as metas, a stack e o roadmap p
 ## Decisões já tomadas (resumo)
 - Notificação por e-mail (SMTP do Gmail, senha de app), não Telegram.
 - Voos: Travelpayouts para varredura diária e SerpApi (máx. 3 consultas por execução) para confirmar candidatos. A Amadeus Self-Service foi descontinuada.
-- Cruzeiros: lidos da revendedora The Cruise Web (sitemap + HTML simples, preço "a partir de" em USD por pessoa, taxas incluídas), convertidos para BRL. Meta: R$ 3.600 por pessoa. Os sites oficiais não servem (MSC Brasil bloqueia robôs; buscas dependem de JavaScript).
+- Cruzeiros: lidos da revendedora The Cruise Web (sitemap + HTML simples, preço "a partir de" em USD por pessoa, taxas incluídas), convertidos para BRL. Meta por pessoa depende da categoria do navio (config.py): novo R$ 3.600, moderno R$ 3.000 (padrão para navio desconhecido), antigo R$ 2.500. Os sites oficiais não servem (MSC Brasil bloqueia robôs; buscas dependem de JavaScript).
 - Segunda fonte de cruzeiros: 123 Cruzeiros, só as páginas /f-... pelo sitemap público (o robots.txt proíbe /search?, nunca automatize a busca). Preço por saída em USD, cabine interna na maioria. Cache em historico.json (chave "f123"): saída nova é lida uma vez, só as da janela são relidas.
 - O workflow tem a opção sem_voos (aba Actions > Run workflow) para testar cruzeiros sem gastar buscas do SerpApi; localmente use --sem-voos.
 - Gemini (modelo gemini-3.5-flash-lite; o 2.5-flash não aceita mais contas novas) é só o plano B quando o regex do preço falha. A comparação com metas e histórico é em Python.

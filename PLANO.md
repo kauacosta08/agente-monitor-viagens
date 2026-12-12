@@ -34,7 +34,7 @@ Duração: 6 a 7 noites
 Companhias de interesse: MSC Cruzeiros, Royal Caribbean e Norwegian (NCL)
 Período desejado: embarque de 15/11/2027 até 10/12/2027, encaixando na viagem de ~18 dias
 Tipo de cabine: Externa (varanda não é obrigatória), para 4 pessoas (3 adultos + 1 adolescente de 14 anos). Verificar se o preço por pessoa muda com a ocupação da cabine.
-Teto de Preço Alvo: Abaixo de R$ 3.600,00 por pessoa, com taxas inclusas (subiu de R$ 3.200 depois da Black Friday da MSC, quando houve 6 noites no MSC Seashore por menos de R$ 3.000)
+Teto de Preço Alvo: depende do navio (decidido em 11/12/2026, porque R$ 3.500 é ótimo num navio novo como o MSC World America, mas não no Seashore): navios novos até R$ 3.600, modernos (Seashore, Seaside, Oasis, Harmony...) até R$ 3.000, mais antigos até R$ 2.500, por pessoa, com taxas inclusas. As listas de navios por categoria ficam em config.py (NAVIOS_NOVOS, NAVIOS_ANTIGOS; o resto é "moderno") e podem ser ajustadas. O R$ 3.600 original veio da Black Friday da MSC (6 noites no MSC Seashore por menos de R$ 3.000). A regra dos 15% de queda continua igual para todos os navios.
 Limite do dado: o preço lido é o "a partir de" do roteiro, o menor entre todas as saídas (2027 e 2028), em geral da cabine interna. O e-mail avisa isso e leva ao site para confirmar a data e a cabine externa. A janela de embarque aceita 3 dias de tolerância (12/11 a 13/12).
 Regra de promoção: Avisar sempre que o preço cair mais de 15% em relação à média histórica salva, ou quando a companhia lançar uma promoção, mesmo que o preço continue acima do teto.
 

@@ -138,13 +138,16 @@ def processar_cruzeiros(estado: dict, chave_gemini: str | None):
             {**roteiros[url], "url": url, "datas": res["datas"], "preco_usd": res["preco_usd"]}
         )
         preco_brl = res["preco_usd"] * cambio
-        motivos, media_usd = regras.avaliar_cruzeiro(registro, res["preco_usd"], preco_brl)
+        navio = roteiros[url]["navio"]
+        motivos, media_usd = regras.avaliar_cruzeiro(registro, res["preco_usd"], preco_brl, navio=navio)
         if motivos:
             alertas.append(
                 {
                     **roteiros[url],
                     "url": url,
                     "fonte": "The Cruise Web",
+                    "categoria": regras.categoria_do_navio(navio),
+                    "teto_brl": regras.teto_cruzeiro(navio),
                     "preco_usd": res["preco_usd"],
                     "preco_brl": preco_brl,
                     "cambio": cambio,
@@ -197,12 +200,16 @@ def processar_123(estado: dict, panorama: list[dict]):
     for url, saida in resumo["ofertas"]:
         registro = registros.setdefault(url, regras.nova_entrada())
         preco_brl = saida["preco_usd"] * valor_cambio
-        motivos, media_usd = regras.avaliar_cruzeiro(registro, saida["preco_usd"], preco_brl)
+        motivos, media_usd = regras.avaliar_cruzeiro(
+            registro, saida["preco_usd"], preco_brl, navio=saida["navio"]
+        )
         if motivos:
             alertas.append(
                 {
                     "linha": cruzeiros123.linha_da_url(url),
                     "navio": saida["navio"],
+                    "categoria": regras.categoria_do_navio(saida["navio"]),
+                    "teto_brl": regras.teto_cruzeiro(saida["navio"]),
                     "porto": saida["porto"],
                     "noites": saida["noites"],
                     "url": url,

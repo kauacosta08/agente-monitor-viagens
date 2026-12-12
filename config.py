@@ -45,7 +45,27 @@ CONSULTAS_SERPAPI_POR_EXECUCAO = 3
 # Fonte: roteiros da revendedora The Cruise Web (HTML simples, preços em USD por pessoa,
 # ocupação dupla, taxas incluídas). O preço "a partir de" é o menor entre todas as saídas
 # do roteiro e costuma ser o da cabine mais barata (em geral, interna).
-TETO_CRUZEIRO_BRL = 3600  # por pessoa, com taxas
+# O teto depende do navio: R$ 3.500 num navio novo é ótimo, mas num navio antigo não.
+# Cada navio cai em uma categoria; navios que não estão nas listas ficam em "moderno".
+TETOS_CRUZEIRO_BRL = {  # por pessoa, com taxas
+    "novo": 3600,
+    "moderno": 3000,
+    "antigo": 2500,
+}
+NAVIOS_NOVOS = (
+    "MSC World Europa", "MSC World America", "MSC World Asia", "MSC World Atlantic", "MSC Seascape",
+    "Icon of the Seas", "Star of the Seas", "Utopia of the Seas", "Legend of the Seas",
+    "Hero of the Seas", "Norwegian Prima", "Norwegian Viva", "Norwegian Aqua", "Norwegian Luna",
+    "Norwegian Aura",
+)
+NAVIOS_ANTIGOS = (
+    "MSC Opera", "MSC Poesia", "Adventure of the Seas", "Explorer of the Seas", "Vision of the Seas",
+    "Rhapsody of the Seas", "Enchantment of the Seas", "Radiance of the Seas", "Brilliance of the Seas",
+    "Jewel of the Seas", "Serenade of the Seas", "Freedom of the Seas", "Liberty of the Seas",
+    "Independence of the Seas", "Norwegian Pearl", "Norwegian Gem", "Norwegian Jewel", "Norwegian Dawn",
+    "Norwegian Star", "Norwegian Sun", "Norwegian Epic",
+)
+TETO_CRUZEIRO_BRL = TETOS_CRUZEIRO_BRL["novo"]  # o maior teto (usado onde o navio não é conhecido)
 NOITES_CRUZEIRO = (6, 7)
 LINHAS_CRUZEIRO = {  # trecho da URL -> nome para o e-mail
     "msc-cruises": "MSC",
