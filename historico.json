@@ -1,7 +1,7 @@
 {
   "cambio": {
     "data": "2026-12-17",
-    "valor": 5.7535
+    "valor": 5.7207
   },
   "cruzeiros": {
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-grandiosa/7-nights-east-caribbean-from-port-canaveral-florida": {
@@ -36,10 +36,11 @@
         409.0,
         409.0,
         409.0,
+        409.0,
         409.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": 389.0
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-meraviglia/6-nights-west-caribbean-from-miami-florida": {
@@ -82,10 +83,11 @@
         529.0,
         529.0,
         529.0,
+        529.0,
         529.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": 529.0
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seashore/7-nights-east-caribbean-from-miami-florida-2": {
@@ -112,10 +114,11 @@
         689.0,
         689.0,
         689.0,
+        689.0,
         689.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-seashore/7-nights-east-caribbean-from-port-canaveral-florida-1": {
@@ -190,10 +193,11 @@
         638.0,
         638.0,
         638.0,
+        638.0,
         638.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": 618.0
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-america/7-nights-west-caribbean-from-miami-florida": {
@@ -220,10 +224,11 @@
         778.0,
         778.0,
         778.0,
+        778.0,
         778.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-atlantic/6-nights-east-caribbean-from-port-canaveral-florida": {
@@ -258,10 +263,11 @@
         841.0,
         841.0,
         841.0,
+        841.0,
         841.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-world-atlantic/7-nights-west-caribbean-from-port-canaveral-florida-2": {
@@ -288,10 +294,11 @@
         801.0,
         801.0,
         801.0,
+        801.0,
         801.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/6-night-eastern-caribbean-cruise-from-miami-florida-1": {
@@ -334,10 +341,11 @@
         719.0,
         719.0,
         719.0,
+        719.0,
         719.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aqua/7-night-caribbean-round-trip-orlando-cruise-nassau-and-cozumel-from-port-canaveral-florida": {
@@ -436,10 +444,11 @@
         875.0,
         875.0,
         875.0,
+        875.0,
         875.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-aura/7-night-western-caribbean-with-great-stirrup-cay-cruise-from-miami-florida": {
@@ -490,10 +499,11 @@
         629.0,
         629.0,
         629.0,
+        629.0,
         629.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": 629.0
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-epic/7-night-caribbean-cruise-great-stirrup-cay-and-cozumel-from-port-canaveral-florida": {
@@ -528,10 +538,11 @@
         669.0,
         669.0,
         669.0,
+        669.0,
         669.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-epic/7-night-caribbean-round-trip-orlando-cruise-great-stirrup-cay-jamaica-grand-cayman-and-cozumel-from-port-canaveral-florida": {
@@ -614,10 +625,11 @@
         790.0,
         790.0,
         790.0,
+        790.0,
         790.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-luna/7-night-caribbean-round-trip-miami-cruise-great-stirrup-cay-and-dominican-republic-from-miami-florida-1": {
@@ -644,10 +656,11 @@
         790.0,
         790.0,
         790.0,
+        790.0,
         790.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/norwegian-cruise-line/ship-norwegian-luna/7-night-eastern-caribbean-cruise-from-port-canaveral-florida-10": {
@@ -786,10 +799,11 @@
         792.0,
         792.0,
         792.0,
+        792.0,
         792.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-allure-of-the-seas/7-night-perfect-day-cococay-and-caribbean-holiday-from-miami-florida": {
@@ -856,10 +870,11 @@
         557.0,
         557.0,
         557.0,
+        557.0,
         557.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": 557.0
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/6-night-western-caribbean-cruise-from-fort-lauderdale-florida-3": {
@@ -886,10 +901,11 @@
         602.0,
         497.0,
         497.0,
+        497.0,
         497.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": 497.0
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-eastern-caribbean-holiday-cruise-from-port-canaveral-florida": {
@@ -924,10 +940,11 @@
         719.0,
         617.0,
         617.0,
+        617.0,
         617.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-western-caribbean-holiday-cruise-from-fort-lauderdale-florida-1": {
@@ -1050,10 +1067,11 @@
         825.0,
         825.0,
         825.0,
+        825.0,
         825.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-harmony-of-the-seas/7-nights-western-caribbean-and-perfect-day-cruise-from-port-canaveral-florida": {
@@ -1088,10 +1106,11 @@
         826.0,
         826.0,
         826.0,
+        826.0,
         826.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-hero-of-the-seas/7-night-perfect-day-cococay-and-caribbean-holiday-cruise-from-miami-florida": {
@@ -1126,10 +1145,11 @@
         1291.0,
         1291.0,
         1291.0,
+        1291.0,
         1291.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-hero-of-the-seas/7-night-perfect-day-cococay-and-western-caribbean-cruise-from-miami-florida": {
@@ -1156,10 +1176,11 @@
         1291.0,
         1291.0,
         1291.0,
+        1291.0,
         1291.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-icon-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-miami-florida": {
@@ -1226,10 +1247,11 @@
         604.0,
         604.0,
         604.0,
+        604.0,
         604.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": 604.0
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-eastern-caribbean-and-perfect-day-cruise-from-miami-florida-2": {
@@ -1264,10 +1286,11 @@
         841.0,
         841.0,
         841.0,
-        841.0
+        841.0,
+        899.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-perfect-day-at-cococay-and-caribbean-cruise-from-miami-florida-1": {
@@ -1334,10 +1357,11 @@
         652.0,
         652.0,
         652.0,
+        652.0,
         652.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-independence-of-the-seas/7-night-western-caribbean-cruise-from-miami-florida-2": {
@@ -1396,10 +1420,11 @@
         1081.0,
         1081.0,
         1081.0,
+        1081.0,
         1081.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-legend-of-the-seas/6-nights-western-caribbean-and-perfect-day-holiday-cruise-from-fort-lauderdale-florida": {
@@ -1530,10 +1555,11 @@
         1225.0,
         1225.0,
         1225.0,
+        1225.0,
         1225.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-nights-western-caribbean-and-perfect-day-cruise-from-port-canaveral-florida-1": {
@@ -1568,10 +1594,11 @@
         1324.0,
         1324.0,
         1324.0,
+        1324.0,
         1324.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-star-of-the-seas/7-nights-western-caribbean-holiday-cruise-from-port-canaveral-florida": {
@@ -1646,10 +1673,11 @@
         689.0,
         689.0,
         689.0,
+        689.0,
         689.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:21",
+      "ultima_consulta": "2026-12-17T17:27:39",
       "ultimo_alerta": null
     },
     "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-symphony-of-the-seas/6-night-western-caribbean-cruise-from-miami-florida-6": {
@@ -1686,10 +1714,11 @@
         1214.0,
         1214.0,
         1214.0,
+        1214.0,
         1214.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-11653931-msc-msc-world-atlantic-caribe": {
@@ -1710,10 +1739,11 @@
         901.0,
         901.0,
         901.0,
+        901.0,
         901.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-11675443-msc-msc-grandiosa-caribe": {
@@ -1731,10 +1761,11 @@
         666.0,
         666.0,
         666.0,
+        666.0,
         666.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-11675562-msc-msc-seashore-caribe": {
@@ -1753,10 +1784,11 @@
         500.0,
         500.0,
         500.0,
+        500.0,
         500.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": 500.0
     },
     "https://www.123cruzeiros.com.br/f-11675597-msc-msc-seashore-caribe": {
@@ -1777,10 +1809,11 @@
         632.0,
         632.0,
         632.0,
+        632.0,
         632.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": 632.0
     },
     "https://www.123cruzeiros.com.br/f-12009857-norwegian-cruise-line-norwegian-aura-caribe": {
@@ -1798,10 +1831,11 @@
         894.0,
         894.0,
         894.0,
+        894.0,
         894.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12083466-msc-msc-seashore-caribe": {
@@ -1820,10 +1854,11 @@
         688.0,
         688.0,
         688.0,
+        688.0,
         688.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12148666-royal-caribbean-independence-of-the-seas-caribe": {
@@ -1839,10 +1874,11 @@
         547.0,
         547.0,
         547.0,
+        547.0,
         547.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12148680-royal-caribbean-independence-of-the-seas-caribe": {
@@ -1857,10 +1893,11 @@
         919.0,
         919.0,
         919.0,
+        919.0,
         919.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12148687-royal-caribbean-independence-of-the-seas-caribe": {
@@ -1876,10 +1913,11 @@
         595.0,
         595.0,
         595.0,
+        595.0,
         595.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12230684-royal-caribbean-hero-of-the-seas-caribe": {
@@ -1894,10 +1932,11 @@
         1507.0,
         1507.0,
         1507.0,
+        1507.0,
         1507.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12259656-royal-caribbean-symphony-of-the-seas-caribe": {
@@ -1912,10 +1951,11 @@
         700.0,
         700.0,
         700.0,
+        690.0,
         690.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12259663-royal-caribbean-symphony-of-the-seas-caribe": {
@@ -1929,10 +1969,11 @@
         736.0,
         736.0,
         736.0,
+        736.0,
         736.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12349847-royal-caribbean-explorer-of-the-seas-caribe": {
@@ -1954,10 +1995,11 @@
         534.0,
         534.0,
         534.0,
+        534.0,
         534.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": 480.0
     },
     "https://www.123cruzeiros.com.br/f-12383078-royal-caribbean-harmony-of-the-seas-caribe": {
@@ -1979,10 +2021,11 @@
         887.0,
         887.0,
         887.0,
+        887.0,
         887.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-12741938-norwegian-cruise-line-norwegian-aura-caribe": {
@@ -2000,10 +2043,11 @@
         899.0,
         899.0,
         899.0,
+        899.0,
         899.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-13180428-royal-caribbean-allure-of-the-seas-caribe": {
@@ -2018,10 +2062,11 @@
         765.0,
         812.0,
         812.0,
+        812.0,
         812.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-13180434-royal-caribbean-allure-of-the-seas-caribe": {
@@ -2035,10 +2080,11 @@
         894.0,
         894.0,
         894.0,
+        894.0,
         894.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-13180506-royal-caribbean-explorer-of-the-seas-caribe": {
@@ -2054,10 +2100,11 @@
         645.0,
         645.0,
         645.0,
+        645.0,
         645.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-13180518-royal-caribbean-explorer-of-the-seas-caribe": {
@@ -2071,10 +2118,11 @@
         844.0,
         844.0,
         844.0,
+        844.0,
         844.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-13180548-royal-caribbean-explorer-of-the-seas-caribe": {
@@ -2090,10 +2138,11 @@
         665.0,
         665.0,
         665.0,
+        665.0,
         665.0
       ],
       "tinha_dados": true,
-      "ultima_consulta": "2026-12-17T05:01:34",
+      "ultima_consulta": "2026-12-17T17:27:43",
       "ultimo_alerta": null
     },
     "https://www.123cruzeiros.com.br/f-7391156-royal-caribbean-star-of-the-seas-caribe": {
@@ -2110,7 +2159,7 @@
       "ultimo_alerta": null
     }
   },
-  "cursor": 9,
+  "cursor": 12,
   "f123": {
     "https://www.123cruzeiros.com.br/f-10037970-royal-caribbean-freedom-of-the-seas-caribe": {
       "cabine": "interna",
@@ -14289,7 +14338,7 @@
       "menor": null,
       "precos": [],
       "tinha_dados": false,
-      "ultima_consulta": "2026-12-14T02:56:45",
+      "ultima_consulta": "2026-12-17T17:27:11",
       "ultimo_alerta": null
     },
     "FLL|2027-11-30|2027-12-18": {
@@ -14331,7 +14380,7 @@
       "menor": null,
       "precos": [],
       "tinha_dados": false,
-      "ultima_consulta": "2026-12-14T02:56:32",
+      "ultima_consulta": "2026-12-17T17:26:57",
       "ultimo_alerta": null
     },
     "MCO|2027-11-30|2027-12-18": {
@@ -14415,7 +14464,7 @@
       "menor": null,
       "precos": [],
       "tinha_dados": false,
-      "ultima_consulta": "2026-12-14T02:56:56",
+      "ultima_consulta": "2026-12-17T17:27:32",
       "ultimo_alerta": null
     },
     "TPA|2027-11-30|2027-12-18": {
